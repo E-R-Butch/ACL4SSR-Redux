@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：EasyPrivacy列表，隐私保护，屏蔽隐私追踪
 # 来源：https://easylist-downloads.adblockplus.org/easyprivacy.txt
-# 数量：40764条
+# 数量：40767条
 
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
@@ -13031,6 +13031,7 @@ DOMAIN-SUFFIX,form.harvardbusiness.org
 DOMAIN-SUFFIX,form.innovative-design-lab.com
 DOMAIN-SUFFIX,form.vocalink.com
 DOMAIN-SUFFIX,formaciones.arin-innovation.com
+DOMAIN-SUFFIX,formalytics.dev
 DOMAIN-SUFFIX,forms-emea.lenovo.com
 DOMAIN-SUFFIX,forms.accc-cancer.org
 DOMAIN-SUFFIX,forms.anthology.com
@@ -23397,6 +23398,7 @@ DOMAIN-SUFFIX,oci.dyn.com
 DOMAIN-SUFFIX,ocmxbu.hanatour.com
 DOMAIN-SUFFIX,ocpgll.bannerbuzz.ca
 DOMAIN-SUFFIX,ocpi.americanexpress.ca
+DOMAIN-SUFFIX,ocs.ameriprise.com
 DOMAIN-SUFFIX,ocs.hagerty.com
 DOMAIN-SUFFIX,ocular.chollometro.com
 DOMAIN-SUFFIX,ocular.dealabs.com
@@ -37822,6 +37824,7 @@ DOMAIN-SUFFIX,u.strike.bz
 DOMAIN-SUFFIX,u0crsrah75fy.camberlion.com
 DOMAIN-SUFFIX,u1sdata.webullfintech.com
 DOMAIN-SUFFIX,u299.libelle-lekker.be
+DOMAIN-SUFFIX,u44.pnc.com
 DOMAIN-SUFFIX,u46.pnc.com
 DOMAIN-SUFFIX,u47.pnc.com
 DOMAIN-SUFFIX,u652.myplainview.com
