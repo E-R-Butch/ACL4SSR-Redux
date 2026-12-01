@@ -9,6 +9,9 @@ DOMAIN,sentry.io
 DOMAIN-SUFFIX,ingest.us.sentry.io
 DOMAIN,otel.gitkraken.com
 
+# Statsig JS event collection (/v1/rgstr).
+DOMAIN,prodregistryv2.org
+
 # Shared engagement/marketing assets
 DOMAIN-SUFFIX,braze-images.com
 

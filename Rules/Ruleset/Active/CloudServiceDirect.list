@@ -52,3 +52,6 @@ DOMAIN,chat.novixlink.com
 # https://www.dmca.com/Badges.aspx
 # Badge payloads matched on both paths with little proxy benefit; prefer direct.
 DOMAIN,images.dmca.com
+
+# Statsig JS feature-gate and dynamic-configuration initialization (/v1/initialize).
+DOMAIN,featureassets.org
