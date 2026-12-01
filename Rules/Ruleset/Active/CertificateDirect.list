@@ -12,6 +12,7 @@ DOMAIN,crt.sectigo.com
 # Sectigo/USERTrust OCSP responders; public certificate status, not telemetry.
 # https://www.sectigo.com/knowledge-base/detail/OCSP-and-CRL-access-information
 DOMAIN,ocsp.usertrust.com
+DOMAIN,ocsp.sectigo.com
 DOMAIN,ocsp.comodoca.com
 
 # Let's Encrypt CRLs; exact observed hosts only
