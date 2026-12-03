@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：EasyPrivacy列表，隐私保护，屏蔽隐私追踪
 # 来源：https://easylist-downloads.adblockplus.org/easyprivacy.txt
-# 数量：40768条
+# 数量：40770条
 
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
@@ -7382,6 +7382,7 @@ DOMAIN-SUFFIX,beacon.watch.impress.co.jp
 DOMAIN-SUFFIX,beacon.webpresence.work
 DOMAIN-SUFFIX,beacon.wikia-services.com
 DOMAIN-SUFFIX,beaconcdn.qq.com
+DOMAIN-SUFFIX,beacons-wbd.mediamelon.com
 DOMAIN-SUFFIX,beacons.digital.disneyadvertising.com
 DOMAIN-SUFFIX,beacons.mediamelon.com
 DOMAIN-SUFFIX,beafdf.restaupro.com
@@ -31718,6 +31719,7 @@ DOMAIN-SUFFIX,sst.carwow
 DOMAIN-SUFFIX,sst.colemanfurniture.com
 DOMAIN-SUFFIX,sst.cooperativa.cl
 DOMAIN-SUFFIX,sst.fdiintelligence.com
+DOMAIN-SUFFIX,sst.koelewijn.nl
 DOMAIN-SUFFIX,sst.leroymerlin.pl
 DOMAIN-SUFFIX,sst.shopware.com
 DOMAIN-SUFFIX,sst.vrijopnaam.nl
