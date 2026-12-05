@@ -29,6 +29,20 @@ DOMAIN,bsbsb.cc
 DOMAIN,evoxt.com
 DOMAIN,console.evoxt.com
 
+# ByteVirt public VPS website and Looking Glass. Both pages loaded reliably over direct connections.
+# https://bytevirt.com/store/la-china-optimized-cn2-gia
+DOMAIN,bytevirt.com
+DOMAIN,lg.bytevirt.com
+
+# Gamer520's public website. Match the ordinary host and the observed escaped host.
+# The homepage loaded over repeated direct connections.
+DOMAIN,www.gamer520.com
+DOMAIN,www\.gamer520.com
+
+# Image hosts referenced by the Gamer520 homepage. Matching images loaded reliably over direct connections.
+DOMAIN,ig.freer.blog
+DOMAIN,img.odbgo.com
+
 # NovixLink's Chatwoot customer-support component, loaded by its official contact page.
 # https://novixlink.com/en/contact-us
 # Repeated SDK downloads favor direct; no conversation or message was submitted.
@@ -38,6 +52,9 @@ DOMAIN,chat.novixlink.com
 # https://www.dmca.com/Badges.aspx
 # Badge payloads matched on both paths with little proxy benefit; prefer direct.
 DOMAIN,images.dmca.com
+
+# Statsig JS feature-gate and dynamic-configuration initialization (/v1/initialize).
+DOMAIN,featureassets.org
 
 # Cloudflare's published IPv4 time-service endpoints. Both returned valid NTP
 # replies over mainland direct, including repeated replies on the paced retest.

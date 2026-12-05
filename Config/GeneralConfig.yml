@@ -72,6 +72,7 @@ dns:
     - "*.local"
     - localhost
     - localhost.ptlogin2.qq.com
+    - localhost.weixin.qq.com
     - time.*.com
     - time.*.gov
     - time.*.edu.cn

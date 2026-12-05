@@ -1,6 +1,6 @@
 # 内容：设备与应用内置遥测（HaGeZi native 追踪器清单）
 # 来源：https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.samsung.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.huawei.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.vivo.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.winoffice.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.amazon.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku.txt
-# 数量：3547条
+# 数量：3554条
 
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -9,6 +9,7 @@ DOMAIN-SUFFIX,11-c3.bigdata.ctc.neo.xiaomi.com
 DOMAIN-SUFFIX,3px.axp.amazon-adsystem.com
 DOMAIN-SUFFIX,3rdupgrade.pandora.xiaomi.com
 DOMAIN-SUFFIX,5-c3.bigdata.ctc.neo.xiaomi.com
+DOMAIN-SUFFIX,75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 DOMAIN-SUFFIX,a-ring-fallback.msedge.net
 DOMAIN-SUFFIX,a-ring.msedge.net
 DOMAIN-SUFFIX,a.hl.mi.com
@@ -162,15 +163,14 @@ DOMAIN-SUFFIX,ad.intl.xiaomi.com.mgslb.com
 DOMAIN-SUFFIX,ad.mi.com
 DOMAIN-SUFFIX,ad.miui.com
 DOMAIN-SUFFIX,ad.msn.com
-DOMAIN-SUFFIX,ad.qa.ap.int.roku.com
 DOMAIN-SUFFIX,ad.quickapp.hybrid.xiaomi.com
 DOMAIN-SUFFIX,ad.rus.xiaomi.com
 DOMAIN-SUFFIX,ad.tiktok.tv
 DOMAIN-SUFFIX,ad.tiktokv.com
 DOMAIN-SUFFIX,ad.tiktokv.eu
 DOMAIN-SUFFIX,ad.tiktokv.us
-DOMAIN-SUFFIX,ad.usw2.qa.ap.int.roku.com
 DOMAIN-SUFFIX,ad.xiaomi.com
+DOMAIN-SUFFIX,ad.xiaomi.com.mgslb.com
 DOMAIN-SUFFIX,adeng-identity-prod3.bdp.roku.com
 DOMAIN-SUFFIX,adeng-looker-bi-oneview-prod-1001.bdp.roku.com
 DOMAIN-SUFFIX,adeng-looker-dev-1001.bdp.roku.com
@@ -262,7 +262,6 @@ DOMAIN-SUFFIX,adsfs.oppomobile.com
 DOMAIN-SUFFIX,adskit.juno.alexa.amazon.dev
 DOMAIN-SUFFIX,adstore.response.gcp.eastus.trafficmanager.net
 DOMAIN-SUFFIX,adsyndication.msn.com
-DOMAIN-SUFFIX,adsyndication.msn.com.nsatc.net
 DOMAIN-SUFFIX,adts.lgtvcommon.com
 DOMAIN-SUFFIX,adv.l7.34.sec.miui.com
 DOMAIN-SUFFIX,adv.sec.intl.miui.com
@@ -299,6 +298,7 @@ DOMAIN-SUFFIX,advertising.qa.us-east-1.dev.msc.roku.com
 DOMAIN-SUFFIX,advertising.roku.com
 DOMAIN-SUFFIX,advertising.us-east-1.msc.roku.com
 DOMAIN-SUFFIX,advp.apple.com
+DOMAIN-SUFFIX,adx-ads-fr-heytapmobila-c7870.fr-w01.cngw.heytapmobile.com
 DOMAIN-SUFFIX,adx-ads-fr.heytapmobile.com
 DOMAIN-SUFFIX,adx-ads-ru.heytapmobile.com
 DOMAIN-SUFFIX,adx-ads.realmemobile.com
@@ -322,6 +322,7 @@ DOMAIN-SUFFIX,adx-op-fr.heytapmobile.com
 DOMAIN-SUFFIX,adx-op-in.heytapmobile.com
 DOMAIN-SUFFIX,adx-op-ru.heytapmobile.com
 DOMAIN-SUFFIX,adx-op-sg.heytapmobile.com
+DOMAIN-SUFFIX,adx-u-fr.heytapmobile.com
 DOMAIN-SUFFIX,adx-u-in-heytapmobile-a-9ae47.in-s01.cngw.heytapmobile.com
 DOMAIN-SUFFIX,adx-u-in.heytapmobile.com
 DOMAIN-SUFFIX,adx-u-ru.heytapmobile.com
@@ -439,7 +440,6 @@ DOMAIN-SUFFIX,analytics16-normal-useastred.tiktokw.eu.edgesuite.net
 DOMAIN-SUFFIX,analytics16-normal.tiktok.com
 DOMAIN-SUFFIX,analytics16-normal.tiktok.com.edgesuite.net
 DOMAIN-SUFFIX,analyticsehnwe.servicebus.windows.net
-DOMAIN-SUFFIX,analyticsiot-prod-mobileapps-ehn.servicebus.windows.net
 DOMAIN-SUFFIX,analyticspixel.microsoft.com
 DOMAIN-SUFFIX,ao-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ao-info-lgsmartad-com.aws-prd.net
@@ -667,7 +667,6 @@ DOMAIN-SUFFIX,bn-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,bo-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,bo-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,books-analytics-events.apple.com
-DOMAIN-SUFFIX,books-analytics-events.news.apple-dns.net
 DOMAIN-SUFFIX,bossadmin.pandora.xiaomi.com
 DOMAIN-SUFFIX,box.pandora.xiaomi.com
 DOMAIN-SUFFIX,bpu.samsungelectronics.com
@@ -679,6 +678,7 @@ DOMAIN-SUFFIX,br-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,br.ekatox.com
 DOMAIN-SUFFIX,br.tv.global.mi.com
 DOMAIN-SUFFIX,brc-visio-telemetry.officeapps.live.com
+DOMAIN-SUFFIX,browser-api-au.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-br.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-fr.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-gl-01.heytapmobile.com
@@ -686,6 +686,7 @@ DOMAIN-SUFFIX,browser-api-gl.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-id.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-in.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-my.heytapmobile.com
+DOMAIN-SUFFIX,browser-api-nz.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-ph.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-ru.heytapmobile.com
 DOMAIN-SUFFIX,browser-api-th.heytapmobile.com
@@ -901,6 +902,7 @@ DOMAIN-SUFFIX,cloudconf-app-kz.heytapmobile.com
 DOMAIN-SUFFIX,cloudconf-app-la.heytapmobile.com
 DOMAIN-SUFFIX,cloudconf-app-lb.heytapmobile.com
 DOMAIN-SUFFIX,cloudconf-app-lk.heytapmobile.com
+DOMAIN-SUFFIX,cloudconf-app-lu.heytapmobile.com
 DOMAIN-SUFFIX,cloudconf-app-ly.heytapmobile.com
 DOMAIN-SUFFIX,cloudconf-app-ma.heytapmobile.com
 DOMAIN-SUFFIX,cloudconf-app-md.heytapmobile.com
@@ -1082,7 +1084,6 @@ DOMAIN-SUFFIX,dcintl.push.heytapmobi.com
 DOMAIN-SUFFIX,ddf.di.atlas.samsung.com
 DOMAIN-SUFFIX,de-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,de-gdpr-err-up.vivoglobal.com
-DOMAIN-SUFFIX,de-gdpr-vcode-api.vivoglobal.com
 DOMAIN-SUFFIX,de-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,de-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,de.pandora.xiaomi.com
@@ -1105,7 +1106,6 @@ DOMAIN-SUFFIX,dhfs-my.heytapimage.com
 DOMAIN-SUFFIX,dhfs-ph.heytapimage.com
 DOMAIN-SUFFIX,dhfs-th.oppomobile.com
 DOMAIN-SUFFIX,dhfs-vn.oppomobile.com
-DOMAIN-SUFFIX,dhfsf.oppomobile.com
 DOMAIN-SUFFIX,diagassets.apple.com
 DOMAIN-SUFFIX,diagassets.g.aaplimg.com
 DOMAIN-SUFFIX,diagmon-policy.samsungdm.com
@@ -1164,6 +1164,7 @@ DOMAIN-SUFFIX,eaus2watcab02.blob.core.windows.net
 DOMAIN-SUFFIX,ec-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ec-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ec-rdx2-lgtvsdp-com.aws-prd.net
+DOMAIN-SUFFIX,ecs.nel.measure.office.net.homeonair.net
 DOMAIN-SUFFIX,ee-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ee-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ee-rdx2-lgtvsdp-com.aws-prd.net
@@ -1206,6 +1207,7 @@ DOMAIN-SUFFIX,eu-vcode-api.vivoglobal.com
 DOMAIN-SUFFIX,eu-vcode-od.vivoglobal.com
 DOMAIN-SUFFIX,eu-vcode-or.vivoglobal.com
 DOMAIN-SUFFIX,eu7-info-lgsmartad-com.aws-prd.net
+DOMAIN-SUFFIX,eu7-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,euc-excel-telemetry.officeapps.live.com
 DOMAIN-SUFFIX,euc-excel-telemetry.wac.trafficmanager.net
 DOMAIN-SUFFIX,euc-onenote-telemetry.officeapps.live.com
@@ -1251,6 +1253,7 @@ DOMAIN-SUFFIX,ex-adreq-in.vivoglobal.com
 DOMAIN-SUFFIX,ex-romsp-unifyconfig.vivoglobal.com
 DOMAIN-SUFFIX,excel-telemetry.officeapps.live.com
 DOMAIN-SUFFIX,excel-telemetry.wac.trafficmanager.net
+DOMAIN-SUFFIX,excelonline.nel.measure.office.net.homeonair.net
 DOMAIN-SUFFIX,experiments.apple.com
 DOMAIN-SUFFIX,experiments.apple.com.edgekey.net
 DOMAIN-SUFFIX,extlog.snssdk.com
@@ -1276,7 +1279,6 @@ DOMAIN-SUFFIX,federatedanalytics.amazon.com
 DOMAIN-SUFFIX,feedback.miui.com
 DOMAIN-SUFFIX,feedback.search.microsoft.com
 DOMAIN-SUFFIX,feedbackws.fe.apple-dns.cn
-DOMAIN-SUFFIX,feedbackws.fe.apple-dns.net
 DOMAIN-SUFFIX,feedbackws.fe2.apple-dns.net
 DOMAIN-SUFFIX,feedbackws.icloud.com
 DOMAIN-SUFFIX,feedbackws.icloud.com.cn
@@ -1298,7 +1300,6 @@ DOMAIN-SUFFIX,flow.sec.miui.com
 DOMAIN-SUFFIX,fls-cn.amazon-adsystem.com
 DOMAIN-SUFFIX,fls-cn.amazon.cn
 DOMAIN-SUFFIX,fls-cn.amazon.com
-DOMAIN-SUFFIX,fls-eu.amazon-adsystem.com
 DOMAIN-SUFFIX,fls-eu.amazon.ae
 DOMAIN-SUFFIX,fls-eu.amazon.co.uk
 DOMAIN-SUFFIX,fls-eu.amazon.com
@@ -1315,12 +1316,10 @@ DOMAIN-SUFFIX,fls-eu.amazon.pl
 DOMAIN-SUFFIX,fls-eu.amazon.sa
 DOMAIN-SUFFIX,fls-eu.amazon.se
 DOMAIN-SUFFIX,fls-fe-opf.amazon.com
-DOMAIN-SUFFIX,fls-fe.amazon-adsystem.com
 DOMAIN-SUFFIX,fls-fe.amazon.co.jp
 DOMAIN-SUFFIX,fls-fe.amazon.com
 DOMAIN-SUFFIX,fls-fe.amazon.com.au
 DOMAIN-SUFFIX,fls-fe.amazon.sg
-DOMAIN-SUFFIX,fls-na.amazon-adsystem.com
 DOMAIN-SUFFIX,fls-na.amazon.ca
 DOMAIN-SUFFIX,fls-na.amazon.com
 DOMAIN-SUFFIX,fls-na.amazon.com.br
@@ -1473,6 +1472,7 @@ DOMAIN-SUFFIX,hk-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,hk-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,hk-tracker.trafficmanager.net
 DOMAIN-SUFFIX,hk.tv.global.mi.com
+DOMAIN-SUFFIX,hme-live-loganalytics-namespace.servicebus.windows.net
 DOMAIN-SUFFIX,hme-uat-loganalytics-namespace.servicebus.windows.net
 DOMAIN-SUFFIX,hn-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,hn-info-lgsmartad-com.aws-prd.net
@@ -1517,7 +1517,6 @@ DOMAIN-SUFFIX,iadsdk.apple.com
 DOMAIN-SUFFIX,iadsdk.apple.com.akadns.net
 DOMAIN-SUFFIX,iadsdk.apple.com.edgekey.net
 DOMAIN-SUFFIX,iadworkbench.apple.com
-DOMAIN-SUFFIX,icmskillevents.trafficmanager.net
 DOMAIN-SUFFIX,icosa-service-eu.allawnos.com
 DOMAIN-SUFFIX,icosa-service-fr-01.allawnos.com
 DOMAIN-SUFFIX,icosa-service-fr-02.allawnos.com
@@ -1544,6 +1543,7 @@ DOMAIN-SUFFIX,id.ekatox.com
 DOMAIN-SUFFIX,id.push.heytapmobi.com
 DOMAIN-SUFFIX,id.tv.global.mi.com
 DOMAIN-SUFFIX,identity.browserapps.amazon.de
+DOMAIN-SUFFIX,identity.nel.measure.office.net.intern.schreinereistumpf.de
 DOMAIN-SUFFIX,idiagnostics-mdn1.apple.com
 DOMAIN-SUFFIX,idiagnostics.apple.com
 DOMAIN-SUFFIX,idiagnostics.apple.com.akadns.net
@@ -1593,6 +1593,7 @@ DOMAIN-SUFFIX,in-apponrt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-apport-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-apppnrt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-appprt-stsdk.vivoglobal.com
+DOMAIN-SUFFIX,in-asimov-leafs-events-data.trafficmanager.net
 DOMAIN-SUFFIX,in-cfg-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-cota.vivoglobal.com
 DOMAIN-SUFFIX,in-ctdbonrt-stsdk.vivoglobal.com
@@ -1614,6 +1615,9 @@ DOMAIN-SUFFIX,in-pnrt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-protect-dev.sec.intl.miui.com
 DOMAIN-SUFFIX,in-prt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-rdx2-lgtvsdp-com.aws-prd.net
+DOMAIN-SUFFIX,in-rt-stsdk.vivoglobal.com
+DOMAIN-SUFFIX,in-st-exappupgrade.vivoglobal.com
+DOMAIN-SUFFIX,in-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-third-appstore.vivoglobal.com
 DOMAIN-SUFFIX,in-timesync.vivoglobal.com
 DOMAIN-SUFFIX,in-vcode-api.vivoglobal.com
@@ -1708,7 +1712,6 @@ DOMAIN-SUFFIX,k-ring.msedge.net
 DOMAIN-SUFFIX,ke-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ke-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ke-rdx2-lgtvsdp-com.aws-prd.net
-DOMAIN-SUFFIX,keyniusprod-events.trafficmanager.net
 DOMAIN-SUFFIX,kg-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,kg-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,kg-legacy-analytics.servicebus.windows.net
@@ -1776,6 +1779,7 @@ DOMAIN-SUFFIX,location-i18n.tiktokv.com
 DOMAIN-SUFFIX,location-ie.tiktokv.eu
 DOMAIN-SUFFIX,location-microsoft-com.b-0005.b-msedge.net
 DOMAIN-SUFFIX,location-sg.tiktokv.com
+DOMAIN-SUFFIX,location-ttp2.tiktokv.eu
 DOMAIN-SUFFIX,location-ttp2.tiktokv.us
 DOMAIN-SUFFIX,location-ttp2.tiktokw.eu
 DOMAIN-SUFFIX,location-ttp2.tiktokw.us
@@ -1876,7 +1880,6 @@ DOMAIN-SUFFIX,log19-normal.tiktokv.com
 DOMAIN-SUFFIX,log22-applog-useast1a.tiktokv.com
 DOMAIN-SUFFIX,log22-applog-useast2a.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-alisg.tiktokv.com
-DOMAIN-SUFFIX,log22-normal-alisg.tiktokv.com.kp45.ru
 DOMAIN-SUFFIX,log22-normal-useast1a.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-useast2a.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-zr-alisg.tiktokv.com
@@ -1931,10 +1934,8 @@ DOMAIN-SUFFIX,logs.appsource.microsoft.com
 DOMAIN-SUFFIX,logs.dev.sr.roku.com
 DOMAIN-SUFFIX,logs.n.xiaomi.com
 DOMAIN-SUFFIX,logs.prod.ap.int.roku.com
-DOMAIN-SUFFIX,logs.qa.ap.int.roku.com
 DOMAIN-SUFFIX,logs.roku.com
 DOMAIN-SUFFIX,logs.sr.roku.com
-DOMAIN-SUFFIX,logserver.nzxcloud.cn
 DOMAIN-SUFFIX,logservice-dra.platform.hicloud.com
 DOMAIN-SUFFIX,logservice-dre.platform.dbankcloud.cn
 DOMAIN-SUFFIX,logservice-dre.platform.hicloud.com
@@ -1957,11 +1958,13 @@ DOMAIN-SUFFIX,lu-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,lu-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,lv-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,lv-info-lgsmartad-com.aws-prd.net
+DOMAIN-SUFFIX,lv-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,lxcdn.dl.files.xiaomi.net
 DOMAIN-SUFFIX,ly-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ly-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ly-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,m.beehive.in.intl.miui.com
+DOMAIN-SUFFIX,m365cdn.nel.measure.office.net.homeonair.net
 DOMAIN-SUFFIX,ma-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ma-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ma-rdx2-lgtvsdp-com.aws-prd.net
@@ -2168,6 +2171,7 @@ DOMAIN-SUFFIX,mistat.rus.xiaomi.com.edgesuite.net
 DOMAIN-SUFFIX,mistat.rus.xiaomi.com.ksyna.net
 DOMAIN-SUFFIX,mistat.xiaomi.com
 DOMAIN-SUFFIX,mistat.xiaomi.com.download.ks-cdn.com
+DOMAIN-SUFFIX,mistat.xiaomi.com.mgslb.com
 DOMAIN-SUFFIX,miui-l7-data-other-c3.pt.miui.com
 DOMAIN-SUFFIX,miui-l7-data-other.pt.miui.com
 DOMAIN-SUFFIX,miui.net
@@ -2325,7 +2329,6 @@ DOMAIN-SUFFIX,no-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,no-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,noc-visio-telemetry.officeapps.live.com
 DOMAIN-SUFFIX,notes-analytics-events.apple.com
-DOMAIN-SUFFIX,notes-analytics-events.news.apple-dns.net
 DOMAIN-SUFFIX,notice.game.xiaomi.com
 DOMAIN-SUFFIX,np-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,nsp-logservice-hiview-p01-drru.obs.ru-northwest-2.myhuaweicloud.ru
@@ -2399,6 +2402,7 @@ DOMAIN-SUFFIX,om-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,omes-sec.heytapmobi.com
 DOMAIN-SUFFIX,omes-sec.heytapmobile.com
 DOMAIN-SUFFIX,oms-analytics.trafficmanager.net
+DOMAIN-SUFFIX,onenoteonline.nel.measure.office.net.homeonair.net
 DOMAIN-SUFFIX,onrt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,oop-installer-gl.heytapmobile.com
 DOMAIN-SUFFIX,opay.heytapmobile.com
@@ -2406,6 +2410,7 @@ DOMAIN-SUFFIX,open.snssdk.com
 DOMAIN-SUFFIX,openapi.vip.ptqy.gitv.tv
 DOMAIN-SUFFIX,openlocation-drcn-platform-dbankcloud-com-drcn.appacc.dbankedge.cn
 DOMAIN-SUFFIX,openlocation-drcn.platform.dbankcloud.com
+DOMAIN-SUFFIX,opex-service-eu-allawna-e3dde.fr-w01.cngw.allawnos.com
 DOMAIN-SUFFIX,opex-service-eu.allawnos.com
 DOMAIN-SUFFIX,opex-service-in.allawnos.com
 DOMAIN-SUFFIX,opex-service-sg.allawnos.com
@@ -2464,7 +2469,11 @@ DOMAIN-SUFFIX,pe-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,performance-partners.apple.com
 DOMAIN-SUFFIX,pg-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,pgtbr1-excel-telemetry-vip.officeapps.live.com
+DOMAIN-SUFFIX,pgtbr1-powerpoint-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgtbr2-excel-telemetry-vip.officeapps.live.com
+DOMAIN-SUFFIX,pgtbr2-word-telemetry-vip.officeapps.live.com
+DOMAIN-SUFFIX,pgtca1-excel-telemetry-vip.officeapps.live.com
+DOMAIN-SUFFIX,pgtca1-word-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu1-excel-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu1-powerpoint-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu1-word-telemetry-vip.officeapps.live.com
@@ -2480,6 +2489,7 @@ DOMAIN-SUFFIX,pgteu4-word-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu5-excel-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu5-powerpoint-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu5-word-telemetry-vip.officeapps.live.com
+DOMAIN-SUFFIX,pgtsg1-powerpoint-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgtus1-excel-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgtus1-powerpoint-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgtus1-word-telemetry-vip.officeapps.live.com
@@ -2548,7 +2558,6 @@ DOMAIN-SUFFIX,pri1-id-fe.amazon-adsystem.com
 DOMAIN-SUFFIX,pri1-id-us.amazon-adsystem.com
 DOMAIN-SUFFIX,privacy.miui.com
 DOMAIN-SUFFIX,prod-app-analytics-event-gateway.v.aaplimg.com
-DOMAIN-SUFFIX,prod-eh-v1-analytics.servicebus.windows.net
 DOMAIN-SUFFIX,prod-event-relay-api.v.aaplimg.com
 DOMAIN-SUFFIX,prod-event-relay-books-api.v.aaplimg.com
 DOMAIN-SUFFIX,prod-event-relay-notes-api.v.aaplimg.com
@@ -2685,7 +2694,6 @@ DOMAIN-SUFFIX,rtlog16-applog-useast1a.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-applog-useast2a.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-applog-useast5.us.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-normal-alisg.tiktokv.com
-DOMAIN-SUFFIX,rtlog16-normal-alisg.tiktokv.com.kp45.ru
 DOMAIN-SUFFIX,rtlog16-normal-ie.tiktokv.eu
 DOMAIN-SUFFIX,rtlog16-normal-ind.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-normal-no1a.tiktokv.eu
@@ -2695,6 +2703,7 @@ DOMAIN-SUFFIX,rtlog16-normal-useast5.tiktokv.us
 DOMAIN-SUFFIX,rtlog16-normal-useast8.tiktokv.us
 DOMAIN-SUFFIX,rtlog16-normal-useast8.us.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-normal-useastred.tiktokv.eu
+DOMAIN-SUFFIX,rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 DOMAIN-SUFFIX,rtlog16-normal-zr-alisg.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-normal-zr-useast1a.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-normal-zr.tiktokv.com
@@ -2702,6 +2711,7 @@ DOMAIN-SUFFIX,rtlog16-normal.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-platform-useast5.us.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-tmp-normal-useast1a.tiktokv.com
 DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com
+DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 DOMAIN-SUFFIX,rtlog17-normal-useast1a.tiktokv.com
 DOMAIN-SUFFIX,rtlog17-normal-useast2a.tiktokv.com
 DOMAIN-SUFFIX,rtlog17-normal.tiktokv.com
@@ -2722,7 +2732,6 @@ DOMAIN-SUFFIX,rtlog19-platform-useast5.us.tiktokv.com
 DOMAIN-SUFFIX,rtlog22-applog-useast1a.tiktokv.com
 DOMAIN-SUFFIX,rtlog22-applog-useast2a.tiktokv.com
 DOMAIN-SUFFIX,rtlog22-normal-alisg.tiktokv.com
-DOMAIN-SUFFIX,rtlog22-normal-alisg.tiktokv.com.kp45.ru
 DOMAIN-SUFFIX,rtlog22-normal-useast1a.tiktokv.com
 DOMAIN-SUFFIX,rtlog22-normal-useast2a.tiktokv.com
 DOMAIN-SUFFIX,rtlog22-normal-zr-alisg.tiktokv.com
@@ -2846,7 +2855,6 @@ DOMAIN-SUFFIX,samsung.demdex.net
 DOMAIN-SUFFIX,samsung.ecorebates.com
 DOMAIN-SUFFIX,samsung.telemetry.eyeo.com
 DOMAIN-SUFFIX,samsungacr.com
-DOMAIN-SUFFIX,samsungadhub.com
 DOMAIN-SUFFIX,samsungads.adsmeasurement.com
 DOMAIN-SUFFIX,samsungads.com
 DOMAIN-SUFFIX,samsungafrica.demdex.net
@@ -3017,6 +3025,7 @@ DOMAIN-SUFFIX,sn-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,sn-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,sn-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,sonar.prime-video.amazon.dev
+DOMAIN-SUFFIX,spo.nel.measure.office.net.homeonair.net
 DOMAIN-SUFFIX,sponsored-ads-eu-south-2.amazon-adsystem.com
 DOMAIN-SUFFIX,sponsored-ads-eu.amazon-adsystem.com
 DOMAIN-SUFFIX,sponsored-ads-eu.amazon.ae
@@ -3028,6 +3037,8 @@ DOMAIN-SUFFIX,sponsored-ads-eu.amazon.nl
 DOMAIN-SUFFIX,sponsored-ads-eu.amazon.pl
 DOMAIN-SUFFIX,sponsored-ads-eu.amazon.sa
 DOMAIN-SUFFIX,sponsored-ads-eu.amazon.se
+DOMAIN-SUFFIX,sponsored-ads-eu.jobs.amazon.co.za
+DOMAIN-SUFFIX,sponsored-ads-euc-1.amazon-adsystem.com
 DOMAIN-SUFFIX,sponsored-ads-fe.amazon-adsystem.com
 DOMAIN-SUFFIX,sponsored-ads-na.amazon-adsystem.com
 DOMAIN-SUFFIX,sponsored-ads.amazon.ae
@@ -3090,7 +3101,6 @@ DOMAIN-SUFFIX,stgdata-ads-fr.heytapmobile.com
 DOMAIN-SUFFIX,sticker-service-in.allawnos.com
 DOMAIN-SUFFIX,stjjp.msn.com
 DOMAIN-SUFFIX,stocks-analytics-events.apple.com
-DOMAIN-SUFFIX,stocks-analytics-events.news.apple-dns.net
 DOMAIN-SUFFIX,storedl1.nearme.com.cn
 DOMAIN-SUFFIX,storedl3f.nearme.com.cn
 DOMAIN-SUFFIX,storedl4f.nearme.com.cn
@@ -3115,7 +3125,6 @@ DOMAIN-SUFFIX,t-ring-fallbacks1.msedge.net
 DOMAIN-SUFFIX,t-ring-s2.msedge.net
 DOMAIN-SUFFIX,t-ring-trafficshield.msedge.net
 DOMAIN-SUFFIX,t-ring.msedge.net
-DOMAIN-SUFFIX,t-s2-ring.msedge.net
 DOMAIN-SUFFIX,t1.market.xiaomi.com
 DOMAIN-SUFFIX,t15.market.xiaomi.com
 DOMAIN-SUFFIX,t17.market.xiaomi.com
@@ -3128,6 +3137,7 @@ DOMAIN-SUFFIX,target-us.samsung.com
 DOMAIN-SUFFIX,tbm.snssdk.com
 DOMAIN-SUFFIX,td-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,teams-events-data.trafficmanager.net
+DOMAIN-SUFFIX,teams.nel.measure.office.net.homeonair.net
 DOMAIN-SUFFIX,telecommandsvc.microsoft.com
 DOMAIN-SUFFIX,telem-edge.smartscreen.microsoft.com
 DOMAIN-SUFFIX,telemetry-lcp.trafficmanager.net
@@ -3354,9 +3364,7 @@ DOMAIN-SUFFIX,ureca.samsungapps.com
 DOMAIN-SUFFIX,us-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,us-east.ono.axp.amazon-adsystem.com
 DOMAIN-SUFFIX,us-info-lgsmartad-com.aws-prd.net
-DOMAIN-SUFFIX,us-mesh-events-data-leafs.trafficmanager.net
 DOMAIN-SUFFIX,us-rdx2-lgtvsdp-com.aws-prd.net
-DOMAIN-SUFFIX,us-report.gras.samsungdm.com
 DOMAIN-SUFFIX,us.ekatox.com
 DOMAIN-SUFFIX,us.tv.global.mi.com
 DOMAIN-SUFFIX,us1-excel-telemetry.officeapps.live.com
@@ -3455,7 +3463,6 @@ DOMAIN-SUFFIX,watson.officeint.microsoft.com
 DOMAIN-SUFFIX,watsoncab.trafficmanager.net
 DOMAIN-SUFFIX,wayfinderanalytics.servicebus.windows.net
 DOMAIN-SUFFIX,weather-analytics-events.apple.com
-DOMAIN-SUFFIX,weather-analytics-events.news.apple-dns.net
 DOMAIN-SUFFIX,web-mon-useast2a.byteoversea.com
 DOMAIN-SUFFIX,weus2watcab01.blob.core.windows.net
 DOMAIN-SUFFIX,weus2watcab02.blob.core.windows.net

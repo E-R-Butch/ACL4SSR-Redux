@@ -21,6 +21,10 @@ DOMAIN,fota-cloud-dn.ospserver.net
 # Complete JSON transfers succeeded on both paths; direct median times were lower.
 DOMAIN,e.bambulab.com
 
+# Bambu Lab Wiki and Academy documentation; Mainland transfers of HTML and Wiki assets are stable.
+DOMAIN,wiki.bambulab.com
+DOMAIN,bambulab.com
+
 # SUNLU product and technical-information website; stable direct transfers.
 # https://www.sunlu.com/support/faq
 # Prefer direct for this workload's modest proxy benefit; include the observed log spelling.

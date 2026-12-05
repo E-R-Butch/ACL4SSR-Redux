@@ -30,6 +30,9 @@ DOMAIN,ota.nvidia.com
 # shares this HTTPS host and requires site/browser-level control, not a host block.
 DOMAIN,artalk.bambulab.com
 
+# Bambu Lab community forum; actual topic pages succeed through the proxy.
+DOMAIN,forum.bambulab.com
+
 # eufyMake printer documentation; direct page/style samples were slow or timed out.
 # https://wiki.eufymake.com/en/home
 DOMAIN,wiki.eufymake.com

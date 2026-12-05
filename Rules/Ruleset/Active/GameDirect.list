@@ -21,6 +21,9 @@ DOMAIN-SUFFIX,steamstat.us
 # 游戏平台
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgames.dev
+# Epic Online Services User Helper dynamic configuration CDN.
+DOMAIN,eosh.epicgamescdn.com
+DOMAIN,www.fab.com
 DOMAIN-SUFFIX,ol.epicgames.com
 DOMAIN-SUFFIX,gamepass.com
 DOMAIN-SUFFIX,helpshift.com
