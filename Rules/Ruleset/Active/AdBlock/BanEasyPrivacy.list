@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：EasyPrivacy列表，隐私保护，屏蔽隐私追踪
 # 来源：https://easylist-downloads.adblockplus.org/easyprivacy.txt
-# 数量：40770条
+# 数量：40771条
 
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
@@ -34042,6 +34042,7 @@ DOMAIN-SUFFIX,tag.goldenbees.fr
 DOMAIN-SUFFIX,tag.imagino.com
 DOMAIN-SUFFIX,tag.leadplace.fr
 DOMAIN-SUFFIX,tag.lexer.io
+DOMAIN-SUFFIX,tag.lifmo.ai
 DOMAIN-SUFFIX,tag.minimaid.co.jp
 DOMAIN-SUFFIX,tag.mtrcs.samba.tv
 DOMAIN-SUFFIX,tag.myplay.com
