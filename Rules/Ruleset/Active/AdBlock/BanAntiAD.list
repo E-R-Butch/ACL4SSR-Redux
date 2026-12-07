@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：中文广告与隐私域名增量（anti-AD 减去本项目已覆盖部分与热门站点）
 # 来源：https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt + https://tranco-list.eu/top-1m.csv.zip
-# 数量：12514条
+# 数量：12518条
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,0013.cc
@@ -1169,7 +1169,6 @@ DOMAIN-SUFFIX,alluringbucket.com
 DOMAIN-SUFFIX,allxing.net
 DOMAIN-SUFFIX,allycoop.com
 DOMAIN-SUFFIX,almondbuns.com
-DOMAIN-SUFFIX,almostunited.com
 DOMAIN-SUFFIX,alnw3nsdi.com
 DOMAIN-SUFFIX,alohamiles.com
 DOMAIN-SUFFIX,alongwindedguy.com
@@ -1541,6 +1540,7 @@ DOMAIN-SUFFIX,b4xuj.zzhhts.com
 DOMAIN-SUFFIX,b5h7.com
 DOMAIN-SUFFIX,ba.fqzds.com
 DOMAIN-SUFFIX,babator.com
+DOMAIN-SUFFIX,babelfreak.com
 DOMAIN-SUFFIX,baby.yf898.com
 DOMAIN-SUFFIX,babymoment.net
 DOMAIN-SUFFIX,backbeatmedia.com
@@ -1989,7 +1989,6 @@ DOMAIN-SUFFIX,brownboxgroup.com
 DOMAIN-SUFFIX,browndogmanor.com
 DOMAIN-SUFFIX,browser-statistik.de
 DOMAIN-SUFFIX,browserguides.net
-DOMAIN-SUFFIX,browsermine.com
 DOMAIN-SUFFIX,browserpusher.com
 DOMAIN-SUFFIX,bruisebaseball.com
 DOMAIN-SUFFIX,brunchforher.com
@@ -2049,6 +2048,7 @@ DOMAIN-SUFFIX,buzzaoutlet.com
 DOMAIN-SUFFIX,buzzcity.net
 DOMAIN-SUFFIX,buzzdeck.com
 DOMAIN-SUFFIX,buzzfry.com
+DOMAIN-SUFFIX,buzzoole.com
 DOMAIN-SUFFIX,buzzparadise.com
 DOMAIN-SUFFIX,bvmatqnam.com.vn
 DOMAIN-SUFFIX,bwin2808.com
@@ -2185,7 +2185,6 @@ DOMAIN-SUFFIX,canlytics.com
 DOMAIN-SUFFIX,cannonborough.com
 DOMAIN-SUFFIX,cannonchange.com
 DOMAIN-SUFFIX,canopylabs.com
-DOMAIN-SUFFIX,cantpass.com
 DOMAIN-SUFFIX,canvasandsocks.com
 DOMAIN-SUFFIX,canwi.mobi
 DOMAIN-SUFFIX,caoliuzx.tk
@@ -2614,6 +2613,7 @@ DOMAIN-SUFFIX,colorandnoise.com
 DOMAIN-SUFFIX,colorfilter.net
 DOMAIN-SUFFIX,colorfulneon.com
 DOMAIN-SUFFIX,colorfulpet.com
+DOMAIN-SUFFIX,colorsonchain.com
 DOMAIN-SUFFIX,colossalclouds.com
 DOMAIN-SUFFIX,colossalcoat.com
 DOMAIN-SUFFIX,colossalcry.com
@@ -2665,6 +2665,7 @@ DOMAIN-SUFFIX,consciousremnant.com
 DOMAIN-SUFFIX,consensu.io
 DOMAIN-SUFFIX,consent.23g.io
 DOMAIN-SUFFIX,consent.canalboat.co.uk
+DOMAIN-SUFFIX,consent.dadoslegais.com
 DOMAIN-SUFFIX,consent.dermogrup.com
 DOMAIN-SUFFIX,consent.digiapi.com
 DOMAIN-SUFFIX,consent.dk
@@ -3208,6 +3209,7 @@ DOMAIN-SUFFIX,dianyilm.com
 DOMAIN-SUFFIX,diaoguoshi.mobi
 DOMAIN-SUFFIX,diaopic.14bobo.com
 DOMAIN-SUFFIX,dicecandies.com
+DOMAIN-SUFFIX,dicezing.com
 DOMAIN-SUFFIX,did-it.com
 DOMAIN-SUFFIX,didit.com
 DOMAIN-SUFFIX,diet3dart.com
@@ -3284,6 +3286,7 @@ DOMAIN-SUFFIX,dm.haojuzi.net
 DOMAIN-SUFFIX,dm.sanwen8.com
 DOMAIN-SUFFIX,dm50.jkyd.net
 DOMAIN-SUFFIX,dma.15tianqi.com
+DOMAIN-SUFFIX,dmanalytics1.com
 DOMAIN-SUFFIX,dmdi.pl
 DOMAIN-SUFFIX,dmpcounter.com
 DOMAIN-SUFFIX,dmpprof.com
@@ -4682,7 +4685,6 @@ DOMAIN-SUFFIX,goodlandfp.com
 DOMAIN-SUFFIX,goodmeasure.io
 DOMAIN-SUFFIX,goodreviews.io
 DOMAIN-SUFFIX,googleanalysis.mobi
-DOMAIN-SUFFIX,googleflights-cn.net
 DOMAIN-SUFFIX,googlerank.info
 DOMAIN-SUFFIX,googlers-cn.com
 DOMAIN-SUFFIX,googlesandbox-cn.com
@@ -8230,6 +8232,7 @@ DOMAIN-SUFFIX,preciousplanes.com
 DOMAIN-SUFFIX,precisear.com
 DOMAIN-SUFFIX,precisioncounter.com
 DOMAIN-SUFFIX,predicta.net
+DOMAIN-SUFFIX,predictiveresponse.net
 DOMAIN-SUFFIX,predictplate.com
 DOMAIN-SUFFIX,prefixpatriot.com
 DOMAIN-SUFFIX,premiumhdv.com
@@ -8271,6 +8274,7 @@ DOMAIN-SUFFIX,processplantation.com
 DOMAIN-SUFFIX,proclivitysystems.com
 DOMAIN-SUFFIX,procollecting.com
 DOMAIN-SUFFIX,procuratio.nu
+DOMAIN-SUFFIX,prodsmax.com
 DOMAIN-SUFFIX,producecopy.com
 DOMAIN-SUFFIX,producepickle.com
 DOMAIN-SUFFIX,productsurfer.com
@@ -8375,8 +8379,8 @@ DOMAIN-SUFFIX,push-engage.com
 DOMAIN-SUFFIX,push-free.com
 DOMAIN-SUFFIX,push.5z5zw.com
 DOMAIN-SUFFIX,push.asahiinteractive.com
-DOMAIN-SUFFIX,push.bytesignal.com
 DOMAIN-SUFFIX,push.daksham.in
+DOMAIN-SUFFIX,push.delivery.ethinking.de
 DOMAIN-SUFFIX,push.intreface.com
 DOMAIN-SUFFIX,push.neko-san.fr
 DOMAIN-SUFFIX,push.newscraft.io
@@ -9327,7 +9331,6 @@ DOMAIN-SUFFIX,shouyili.mobi
 DOMAIN-SUFFIX,show.9zwang.com
 DOMAIN-SUFFIX,show.buzzcity.net
 DOMAIN-SUFFIX,show.qx15.com
-DOMAIN-SUFFIX,showcasead.com
 DOMAIN-SUFFIX,showsteel.com
 DOMAIN-SUFFIX,showyoursite.com
 DOMAIN-SUFFIX,shqdown.ggzuhao.com
@@ -10196,6 +10199,7 @@ DOMAIN-SUFFIX,tdstats.com
 DOMAIN-SUFFIX,tealjewel.com
 DOMAIN-SUFFIX,teambounder.com
 DOMAIN-SUFFIX,teamfreightdk.com
+DOMAIN-SUFFIX,teamstatus.net
 DOMAIN-SUFFIX,tearfulglass.com
 DOMAIN-SUFFIX,teasernet.ru
 DOMAIN-SUFFIX,techcatcher.com
