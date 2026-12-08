@@ -1,6 +1,6 @@
 # 内容：设备与应用内置遥测（HaGeZi native 追踪器清单）
 # 来源：https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.samsung.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.huawei.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.vivo.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.winoffice.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.amazon.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos.txt , https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku.txt
-# 数量：3554条
+# 数量：3533条
 
 DOMAIN-SUFFIX,0001-metrics1-data-hicloud-com.geac.dbankedge.cn
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -993,27 +993,6 @@ DOMAIN-SUFFIX,conf-in-dc.heytapdl.com
 DOMAIN-SUFFIX,conf-in-dc.heytapmobile.com
 DOMAIN-SUFFIX,conf-sg-dc.heytapdl.com
 DOMAIN-SUFFIX,confiant.msn.com
-DOMAIN-SUFFIX,conn-service-cn-03.allawntech.com
-DOMAIN-SUFFIX,conn-service-cn-04.allawntech.com
-DOMAIN-SUFFIX,conn-service-cn-05.allawntech.com
-DOMAIN-SUFFIX,conn-service-cn-07.allawntech.com
-DOMAIN-SUFFIX,conn-service-cn-08.allawntech.com
-DOMAIN-SUFFIX,conn-service-eu-03.allawnos.com
-DOMAIN-SUFFIX,conn-service-eu-04.allawnos.com
-DOMAIN-SUFFIX,conn-service-eu-05.allawnos.com
-DOMAIN-SUFFIX,conn-service-eu-07.allawnos.com
-DOMAIN-SUFFIX,conn-service-eu-08.allawnos.com
-DOMAIN-SUFFIX,conn-service-gl-01.allawntech.com
-DOMAIN-SUFFIX,conn-service-in-03.allawnos.com
-DOMAIN-SUFFIX,conn-service-in-04.allawnos.com
-DOMAIN-SUFFIX,conn-service-in-05.allawnos.com
-DOMAIN-SUFFIX,conn-service-in-07.allawnos.com
-DOMAIN-SUFFIX,conn-service-in-08.allawnos.com
-DOMAIN-SUFFIX,conn-service-us-03.allawnos.com
-DOMAIN-SUFFIX,conn-service-us-04.allawnos.com
-DOMAIN-SUFFIX,conn-service-us-05.allawnos.com
-DOMAIN-SUFFIX,conn-service-us-07.allawnos.com
-DOMAIN-SUFFIX,conn-service-us-08.allawnos.com
 DOMAIN-SUFFIX,conn1.coloros.com
 DOMAIN-SUFFIX,conn2.coloros.com
 DOMAIN-SUFFIX,conn3.coloros.com

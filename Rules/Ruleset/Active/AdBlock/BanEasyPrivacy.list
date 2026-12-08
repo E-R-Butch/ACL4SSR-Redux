@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：EasyPrivacy列表，隐私保护，屏蔽隐私追踪
 # 来源：https://easylist-downloads.adblockplus.org/easyprivacy.txt
-# 数量：40771条
+# 数量：40772条
 
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
@@ -37927,6 +37927,7 @@ DOMAIN-SUFFIX,uhlagm.rakurakuseisan.jp
 DOMAIN-SUFFIX,uhlkij.bonprix.it
 DOMAIN-SUFFIX,uhmpda.sunlocation.com
 DOMAIN-SUFFIX,uhn9.up-france.fr
+DOMAIN-SUFFIX,uhoh.etke.cc
 DOMAIN-SUFFIX,uhrsek.shoemarker.co.kr
 DOMAIN-SUFFIX,ui.belboon.com
 DOMAIN-SUFFIX,uicjnk.gumtree.co.za
