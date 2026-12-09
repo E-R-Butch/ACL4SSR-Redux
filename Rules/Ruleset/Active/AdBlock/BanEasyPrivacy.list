@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：EasyPrivacy列表，隐私保护，屏蔽隐私追踪
 # 来源：https://easylist-downloads.adblockplus.org/easyprivacy.txt
-# 数量：40772条
+# 数量：40776条
 
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
@@ -5802,6 +5802,7 @@ DOMAIN-SUFFIX,api.fuck.education
 DOMAIN-SUFFIX,api.june.so
 DOMAIN-SUFFIX,api.ryanyao.design
 DOMAIN-SUFFIX,api.sae.systems
+DOMAIN-SUFFIX,api.trackship.shipengine.com
 DOMAIN-SUFFIX,api.wipmania.com
 DOMAIN-SUFFIX,apilog-web.acfun.cn
 DOMAIN-SUFFIX,apis.4bn.xyz
@@ -8441,6 +8442,7 @@ DOMAIN-SUFFIX,click.glamsquad.com
 DOMAIN-SUFFIX,click.instacartemail.com
 DOMAIN-SUFFIX,click.kataweb.it
 DOMAIN-SUFFIX,click.lenovo.com
+DOMAIN-SUFFIX,click.linkadx.com
 DOMAIN-SUFFIX,click.lmbcustomersupport.com
 DOMAIN-SUFFIX,click.mail.carousell.com
 DOMAIN-SUFFIX,click.mail.thecarousell.com
@@ -11004,6 +11006,7 @@ DOMAIN-SUFFIX,dlziqh9bo7.boring.fm
 DOMAIN-SUFFIX,dm-event.net
 DOMAIN-SUFFIX,dm-target.fishersci.com
 DOMAIN-SUFFIX,dm-target.thermofisher.com
+DOMAIN-SUFFIX,dm.slim01.jp
 DOMAIN-SUFFIX,dm.smfl.jp
 DOMAIN-SUFFIX,dm.syntelli.com
 DOMAIN-SUFFIX,dmarkconsulting.actonservice.com
@@ -27433,6 +27436,7 @@ DOMAIN-SUFFIX,sepvbm.fromyouflowers.com
 DOMAIN-SUFFIX,serv.letudiant.fr
 DOMAIN-SUFFIX,serv1swork.com
 DOMAIN-SUFFIX,servcliente.marathon-sports-ec.com
+DOMAIN-SUFFIX,server.fuse.analytics-engine.com
 DOMAIN-SUFFIX,server.japanbyrivercruise.com
 DOMAIN-SUFFIX,server.olliehorn.com
 DOMAIN-SUFFIX,server2.www1.dr.goldenserviceawards.net.jumia.co.ke
