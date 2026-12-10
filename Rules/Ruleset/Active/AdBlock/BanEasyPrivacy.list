@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：EasyPrivacy列表，隐私保护，屏蔽隐私追踪
 # 来源：https://easylist-downloads.adblockplus.org/easyprivacy.txt
-# 数量：40776条
+# 数量：40783条
 
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
@@ -10436,6 +10436,7 @@ DOMAIN-SUFFIX,dd.seloger-bureaux-commerces.com
 DOMAIN-SUFFIX,dd.seloger.com
 DOMAIN-SUFFIX,dd.selogerneuf.com
 DOMAIN-SUFFIX,dd.viator.com
+DOMAIN-SUFFIX,dd.vinted.lt
 DOMAIN-SUFFIX,dd6zx4ibq538k.cloudfront.net
 DOMAIN-SUFFIX,ddioce.wolverine.com
 DOMAIN-SUFFIX,ddl.alma.iltalehti.fi
@@ -17034,6 +17035,7 @@ DOMAIN-SUFFIX,k.voyageursdumonde.ch
 DOMAIN-SUFFIX,k.voyageursdumonde.fr
 DOMAIN-SUFFIX,k50.rtl2.de
 DOMAIN-SUFFIX,k5app.byjus.com
+DOMAIN-SUFFIX,k7v3q2.vinted.com
 DOMAIN-SUFFIX,kaacsi.belvilla.nl
 DOMAIN-SUFFIX,kabokc.webuy.com
 DOMAIN-SUFFIX,kaden.netoff.co.jp
@@ -18518,6 +18520,7 @@ DOMAIN-SUFFIX,log-lb.skyperfectv.co.jp
 DOMAIN-SUFFIX,log-pq.shopfully.cloud
 DOMAIN-SUFFIX,log-upload-os.hoyolab.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
+DOMAIN-SUFFIX,log.ablyft.com
 DOMAIN-SUFFIX,log.adplex.co.kr
 DOMAIN-SUFFIX,log.aimtell.com
 DOMAIN-SUFFIX,log.aliyuncs.com
@@ -18611,6 +18614,7 @@ DOMAIN-SUFFIX,loglady.skypicker.com
 DOMAIN-SUFFIX,logql.yahoo.co.jp
 DOMAIN-SUFFIX,logs-api.shoprunner.com
 DOMAIN-SUFFIX,logs-ingester.prod.zuddl.com
+DOMAIN-SUFFIX,logs-ingress.svc.vinted.com
 DOMAIN-SUFFIX,logs-partners.coupang.com
 DOMAIN-SUFFIX,logs.51cto.com
 DOMAIN-SUFFIX,logs.adplay.ru
@@ -21049,6 +21053,7 @@ DOMAIN-SUFFIX,metrics-broker.prod.p.tf1.fr
 DOMAIN-SUFFIX,metrics-dra.dt.hicloud.com
 DOMAIN-SUFFIX,metrics-go.experian.com
 DOMAIN-SUFFIX,metrics-ieeexplore.ieee.org
+DOMAIN-SUFFIX,metrics-ingress-web.svc.vinted.com
 DOMAIN-SUFFIX,metrics-logger.spot.im
 DOMAIN-SUFFIX,metrics-now.experian.com
 DOMAIN-SUFFIX,metrics-target.siriusxm.com
@@ -22321,6 +22326,7 @@ DOMAIN-SUFFIX,metrics.viasat.com
 DOMAIN-SUFFIX,metrics.viceroyhotelsandresorts.com
 DOMAIN-SUFFIX,metrics.viega.de
 DOMAIN-SUFFIX,metrics.vikingline.ee
+DOMAIN-SUFFIX,metrics.vinted.lt
 DOMAIN-SUFFIX,metrics.virginatlantic.com
 DOMAIN-SUFFIX,metrics.virginaustralia.com
 DOMAIN-SUFFIX,metrics.virginmedia.com
@@ -25556,6 +25562,7 @@ DOMAIN-SUFFIX,research.leads360.com
 DOMAIN-SUFFIX,research.velocify.com
 DOMAIN-SUFFIX,researchlog.dbresearch.com
 DOMAIN-SUFFIX,resetpassword.surepetcare.io
+DOMAIN-SUFFIX,resjscdn.com
 DOMAIN-SUFFIX,resolution.taxdefensenetwork.com
 DOMAIN-SUFFIX,resolver.msg.global.xiaomi.net.iberostar.com
 DOMAIN-SUFFIX,resources-it.opentext.com

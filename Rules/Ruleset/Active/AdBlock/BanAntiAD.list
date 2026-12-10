@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：中文广告与隐私域名增量（anti-AD 减去本项目已覆盖部分与热门站点）
 # 来源：https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt + https://tranco-list.eu/top-1m.csv.zip
-# 数量：12579条
+# 数量：12581条
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,0013.cc
@@ -539,7 +539,6 @@ DOMAIN-SUFFIX,a-llq.whbmy.com
 DOMAIN-SUFFIX,a-m-s.adnonstop.com
 DOMAIN-SUFFIX,a-pagerank.net
 DOMAIN-SUFFIX,a-sta-cn.upltv.com
-DOMAIN-SUFFIX,a-static.com
 DOMAIN-SUFFIX,a.19869.com
 DOMAIN-SUFFIX,a.198banjia.com
 DOMAIN-SUFFIX,a.53yao.com
@@ -1999,6 +1998,7 @@ DOMAIN-SUFFIX,browndogmanor.com
 DOMAIN-SUFFIX,brownmouse.net
 DOMAIN-SUFFIX,browser-statistik.de
 DOMAIN-SUFFIX,browserguides.net
+DOMAIN-SUFFIX,browsermine.com
 DOMAIN-SUFFIX,browserpusher.com
 DOMAIN-SUFFIX,bruisebaseball.com
 DOMAIN-SUFFIX,brunchforher.com
@@ -2254,7 +2254,6 @@ DOMAIN-SUFFIX,cautiouscherries.com
 DOMAIN-SUFFIX,cautiouscrate.com
 DOMAIN-SUFFIX,cautiouscredit.com
 DOMAIN-SUFFIX,cavecurtain.com
-DOMAIN-SUFFIX,cavy9soho.com
 DOMAIN-SUFFIX,cben9a9s1.com
 DOMAIN-SUFFIX,cbmiocw.com
 DOMAIN-SUFFIX,cbtrk.net
@@ -3442,6 +3441,7 @@ DOMAIN-SUFFIX,dtc-330d.com
 DOMAIN-SUFFIX,dtc-v6t.com
 DOMAIN-SUFFIX,dthvdr9.com
 DOMAIN-SUFFIX,dti-ranker.com
+DOMAIN-SUFFIX,dtxngr.com
 DOMAIN-SUFFIX,du.biqukan.com
 DOMAIN-SUFFIX,dubapkg.cmcmcdn.com
 DOMAIN-SUFFIX,duelvalenza.it
@@ -4192,7 +4192,6 @@ DOMAIN-SUFFIX,fengying5.com
 DOMAIN-SUFFIX,fengyx.com
 DOMAIN-SUFFIX,feqii.com
 DOMAIN-SUFFIX,feraciumus.com
-DOMAIN-SUFFIX,feralfop.com
 DOMAIN-SUFFIX,ferank.fr
 DOMAIN-SUFFIX,fern46.com
 DOMAIN-SUFFIX,fernomius.com
@@ -4408,6 +4407,7 @@ DOMAIN-SUFFIX,freedomgrail.com
 DOMAIN-SUFFIX,freehitscounter.org
 DOMAIN-SUFFIX,freerotator.com
 DOMAIN-SUFFIX,freestat.ws
+DOMAIN-SUFFIX,freestats.net
 DOMAIN-SUFFIX,freestats.tv
 DOMAIN-SUFFIX,freestats.ws
 DOMAIN-SUFFIX,freestudio.info
@@ -4560,7 +4560,6 @@ DOMAIN-SUFFIX,gdicoou.com
 DOMAIN-SUFFIX,gdp.gsgsr.xyz
 DOMAIN-SUFFIX,gdpr-legal-cookie.beeclever.app
 DOMAIN-SUFFIX,gdpr.api.bcdn.jp
-DOMAIN-SUFFIX,gdpr.es
 DOMAIN-SUFFIX,geakr.com
 DOMAIN-SUFFIX,gearbubbles.com
 DOMAIN-SUFFIX,geatmap.com
@@ -4684,6 +4683,7 @@ DOMAIN-SUFFIX,go.gogolm.xyz
 DOMAIN-SUFFIX,go.gotourl.xyz
 DOMAIN-SUFFIX,go.gotourls.bid
 DOMAIN-SUFFIX,go.kshks5.site
+DOMAIN-SUFFIX,go.kukudm.com
 DOMAIN-SUFFIX,go.mobpartner.mobi
 DOMAIN-SUFFIX,go.mudoudou.net
 DOMAIN-SUFFIX,go.onclasrv.com
@@ -4916,7 +4916,6 @@ DOMAIN-SUFFIX,head3high.com
 DOMAIN-SUFFIX,headbandeau.com
 DOMAIN-SUFFIX,headbidder.net
 DOMAIN-SUFFIX,headerbidding.ai
-DOMAIN-SUFFIX,headfresher.com
 DOMAIN-SUFFIX,headydegree.com
 DOMAIN-SUFFIX,healflowers.com
 DOMAIN-SUFFIX,healte.de
@@ -5025,6 +5024,7 @@ DOMAIN-SUFFIX,hk.jtsh123.com
 DOMAIN-SUFFIX,hktedu.site
 DOMAIN-SUFFIX,hl.kuzu.com
 DOMAIN-SUFFIX,hl.quw18.com
+DOMAIN-SUFFIX,hlstatus.com
 DOMAIN-SUFFIX,hly.com
 DOMAIN-SUFFIX,hlzad.com
 DOMAIN-SUFFIX,hm.baidu.com.caiziwuyou.com
@@ -5256,6 +5256,7 @@ DOMAIN-SUFFIX,img.gz9d.com
 DOMAIN-SUFFIX,img.img18.com
 DOMAIN-SUFFIX,img.jgchq.com
 DOMAIN-SUFFIX,img.jwgro.com
+DOMAIN-SUFFIX,img.kukudm.com
 DOMAIN-SUFFIX,img.kuwanpx.com
 DOMAIN-SUFFIX,img.libdd.com
 DOMAIN-SUFFIX,img.qqgeshou.com
@@ -7499,7 +7500,6 @@ DOMAIN-SUFFIX,net-filter.com
 DOMAIN-SUFFIX,net-tracker.notolytix.com
 DOMAIN-SUFFIX,netaffiliation.com
 DOMAIN-SUFFIX,netagent.cz
-DOMAIN-SUFFIX,netandbytes.com
 DOMAIN-SUFFIX,netapplications.com
 DOMAIN-SUFFIX,netbiscuits.net
 DOMAIN-SUFFIX,netclickstats.com
@@ -8321,6 +8321,7 @@ DOMAIN-SUFFIX,prodsmax.com
 DOMAIN-SUFFIX,producecopy.com
 DOMAIN-SUFFIX,producepickle.com
 DOMAIN-SUFFIX,productsurfer.com
+DOMAIN-SUFFIX,proext.com
 DOMAIN-SUFFIX,profanstee.com
 DOMAIN-SUFFIX,profitrumour.com
 DOMAIN-SUFFIX,profitsfly.com
@@ -9521,6 +9522,7 @@ DOMAIN-SUFFIX,smallershops.com
 DOMAIN-SUFFIX,smart-business-foresight.com
 DOMAIN-SUFFIX,smart-business-intuition.com
 DOMAIN-SUFFIX,smart-cloud-intelligence.com
+DOMAIN-SUFFIX,smart-company365.com
 DOMAIN-SUFFIX,smart-counter.net
 DOMAIN-SUFFIX,smart-dmp.com
 DOMAIN-SUFFIX,smart-enterprise-365.com
