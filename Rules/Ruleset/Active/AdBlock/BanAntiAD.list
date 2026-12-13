@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：中文广告与隐私域名增量（anti-AD 减去本项目已覆盖部分与热门站点）
 # 来源：https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt + https://tranco-list.eu/top-1m.csv.zip
-# 数量：12600条
+# 数量：12601条
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,0013.cc
@@ -43,7 +43,6 @@ DOMAIN-SUFFIX,0817tt.com
 DOMAIN-SUFFIX,086186.com
 DOMAIN-SUFFIX,0ci.top
 DOMAIN-SUFFIX,0doo.net
-DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,0pengl.com
 DOMAIN-SUFFIX,0stats.com
 DOMAIN-SUFFIX,0x5.me
@@ -1131,7 +1130,6 @@ DOMAIN-SUFFIX,ak0gsh40.com
 DOMAIN-SUFFIX,akanoo.com
 DOMAIN-SUFFIX,akstat.com
 DOMAIN-SUFFIX,aktion.esprit-club.com
-DOMAIN-SUFFIX,alarmsportsnetwork.com
 DOMAIN-SUFFIX,alda1mure.com
 DOMAIN-SUFFIX,alea6badb.com
 DOMAIN-SUFFIX,alenty.com
@@ -2002,7 +2000,6 @@ DOMAIN-SUFFIX,browsermine.com
 DOMAIN-SUFFIX,browserpusher.com
 DOMAIN-SUFFIX,bruisebaseball.com
 DOMAIN-SUFFIX,brunchforher.com
-DOMAIN-SUFFIX,brushedpoly.com
 DOMAIN-SUFFIX,bs.5442.com
 DOMAIN-SUFFIX,bserail.com
 DOMAIN-SUFFIX,bsrkt.com
@@ -2453,6 +2450,7 @@ DOMAIN-SUFFIX,cleafs.com
 DOMAIN-SUFFIX,clean-1-clean.club
 DOMAIN-SUFFIX,cleanhaircut.com
 DOMAIN-SUFFIX,clearclips.com
+DOMAIN-SUFFIX,cleargit.com
 DOMAIN-SUFFIX,cleverads.vn
 DOMAIN-SUFFIX,clevi.com
 DOMAIN-SUFFIX,click-to-trace.com
@@ -2693,7 +2691,6 @@ DOMAIN-SUFFIX,contadordevisitas.es
 DOMAIN-SUFFIX,contatoreaccessi.com
 DOMAIN-SUFFIX,contaxe.com
 DOMAIN-SUFFIX,content-cooperation.com
-DOMAIN-SUFFIX,content-garden.com
 DOMAIN-SUFFIX,content.s8bbs.com
 DOMAIN-SUFFIX,content22.citi.eu
 DOMAIN-SUFFIX,contentiq.com
@@ -2981,7 +2978,6 @@ DOMAIN-SUFFIX,cushiondrum.com
 DOMAIN-SUFFIX,customerconversio.com
 DOMAIN-SUFFIX,customstat.video.51togic.com
 DOMAIN-SUFFIX,cutecalculator.com
-DOMAIN-SUFFIX,cutopals.com
 DOMAIN-SUFFIX,cutsmarter.net
 DOMAIN-SUFFIX,cutting-edge.in
 DOMAIN-SUFFIX,cv.1o26.com
@@ -3332,6 +3328,7 @@ DOMAIN-SUFFIX,doglobal.com
 DOMAIN-SUFFIX,dojomojo.ninja
 DOMAIN-SUFFIX,doll8tune.com
 DOMAIN-SUFFIX,doll9jiva.com
+DOMAIN-SUFFIX,dollarbouquet.com
 DOMAIN-SUFFIX,dollardelta.com
 DOMAIN-SUFFIX,dollarpuzzle.com
 DOMAIN-SUFFIX,dollarthrill.com
@@ -3798,7 +3795,6 @@ DOMAIN-SUFFIX,earthyfarm.com
 DOMAIN-SUFFIX,east2pony.com
 DOMAIN-SUFFIX,eastcapelots.com
 DOMAIN-SUFFIX,eastpalms.com
-DOMAIN-SUFFIX,eaststanders.com
 DOMAIN-SUFFIX,easy-hit-counter.com
 DOMAIN-SUFFIX,easy-hit-counters.com
 DOMAIN-SUFFIX,easy.lv
@@ -3981,7 +3977,6 @@ DOMAIN-SUFFIX,essaycoupons.com
 DOMAIN-SUFFIX,essaygiants.com
 DOMAIN-SUFFIX,essayplanet.com
 DOMAIN-SUFFIX,estadisticasgratis.com
-DOMAIN-SUFFIX,estat.com
 DOMAIN-SUFFIX,estrack.net
 DOMAIN-SUFFIX,estream.to
 DOMAIN-SUFFIX,estream.xyz
@@ -4323,6 +4318,7 @@ DOMAIN-SUFFIX,fluencymedia.com
 DOMAIN-SUFFIX,fluffybirds.com
 DOMAIN-SUFFIX,flushingbeast.com
 DOMAIN-SUFFIX,flutteringfireman.com
+DOMAIN-SUFFIX,fluxdecor.com
 DOMAIN-SUFFIX,flv.ytshuirun.com
 DOMAIN-SUFFIX,flx1.com
 DOMAIN-SUFFIX,flx2.pnl.agency
@@ -4885,6 +4881,7 @@ DOMAIN-SUFFIX,hanmiyong.com
 DOMAIN-SUFFIX,hao.7654.com
 DOMAIN-SUFFIX,hao.qquu8.com
 DOMAIN-SUFFIX,hao.tiandi.com
+DOMAIN-SUFFIX,hao1.loxue.com
 DOMAIN-SUFFIX,hao222.com
 DOMAIN-SUFFIX,hao549.com
 DOMAIN-SUFFIX,hao916.com
@@ -6285,6 +6282,7 @@ DOMAIN-SUFFIX,lowkeypalmtree.com
 DOMAIN-SUFFIX,lowlatencydata.com
 DOMAIN-SUFFIX,lowvolatilitysolutions.com
 DOMAIN-SUFFIX,lowvolumes.com
+DOMAIN-SUFFIX,loyaltymatrix.com
 DOMAIN-SUFFIX,lp.jiuzhilan.com
 DOMAIN-SUFFIX,lpsxssm.com
 DOMAIN-SUFFIX,lqc006.com
@@ -7878,7 +7876,6 @@ DOMAIN-SUFFIX,ournet-analytics.com
 DOMAIN-SUFFIX,ourot.com
 DOMAIN-SUFFIX,ours3care.com
 DOMAIN-SUFFIX,ourstats.de
-DOMAIN-SUFFIX,oursustainable.com
 DOMAIN-SUFFIX,outbid.io
 DOMAIN-SUFFIX,outdoorsoil.com
 DOMAIN-SUFFIX,outdoorthingy.com
@@ -8692,7 +8689,9 @@ DOMAIN-SUFFIX,rdeswa1.com
 DOMAIN-SUFFIX,rdiul.com
 DOMAIN-SUFFIX,rdtuijian.com
 DOMAIN-SUFFIX,reachforce.com
+DOMAIN-SUFFIX,reachhumans.com
 DOMAIN-SUFFIX,reachjunction.com
+DOMAIN-SUFFIX,reactful.com
 DOMAIN-SUFFIX,reactjspdf.com
 DOMAIN-SUFFIX,reactor.xingye.work
 DOMAIN-SUFFIX,reactwizard.com
@@ -10003,6 +10002,7 @@ DOMAIN-SUFFIX,streamdefence.com
 DOMAIN-SUFFIX,streammobs.com
 DOMAIN-SUFFIX,streamspread.com
 DOMAIN-SUFFIX,streetsort.com
+DOMAIN-SUFFIX,stretchsister.com
 DOMAIN-SUFFIX,stretchsneeze.com
 DOMAIN-SUFFIX,stretchsquirrel.com
 DOMAIN-SUFFIX,stripedbat.com
@@ -11105,7 +11105,6 @@ DOMAIN-SUFFIX,virtualpushplatform.com
 DOMAIN-SUFFIX,virtualvincent.com
 DOMAIN-SUFFIX,visam.info
 DOMAIN-SUFFIX,visibility-stats.com
-DOMAIN-SUFFIX,visibli.com
 DOMAIN-SUFFIX,visionary-business-52.com
 DOMAIN-SUFFIX,visionary-data-intuition.com
 DOMAIN-SUFFIX,visionary-enterprise-ingenuity.com
@@ -11447,6 +11446,7 @@ DOMAIN-SUFFIX,wisedotcom.com
 DOMAIN-SUFFIX,wisetrack.net
 DOMAIN-SUFFIX,wispycity.com
 DOMAIN-SUFFIX,wistfulwaste.com
+DOMAIN-SUFFIX,withcubed.com
 DOMAIN-SUFFIX,withsharks.com
 DOMAIN-SUFFIX,withsounds.com
 DOMAIN-SUFFIX,wittenhorst.eu
@@ -12087,6 +12087,7 @@ DOMAIN-SUFFIX,wzrk.co
 DOMAIN-SUFFIX,x-c.eu
 DOMAIN-SUFFIX,x-playboy.com
 DOMAIN-SUFFIX,x-stat.de
+DOMAIN-SUFFIX,x-traceur.com
 DOMAIN-SUFFIX,x.12381236.com
 DOMAIN-SUFFIX,x.892155.com
 DOMAIN-SUFFIX,x.9dagui.com
