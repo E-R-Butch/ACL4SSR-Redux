@@ -9,6 +9,10 @@ DOMAIN,subca.repository.certum.pl
 # https://www.sectigo.com/knowledge-base/detail/Sectigo-Root-Certificates
 DOMAIN,crt.sectigo.com
 
+# sslTrus intermediate certificates listed in CA Issuers (AIA).
+# http://crt.sectigochina.com/sslTrusRSADVCA.crt
+DOMAIN,crt.sectigochina.com
+
 # Sectigo/USERTrust OCSP responders; public certificate status, not telemetry.
 # https://www.sectigo.com/knowledge-base/detail/OCSP-and-CRL-access-information
 DOMAIN,ocsp.usertrust.com
