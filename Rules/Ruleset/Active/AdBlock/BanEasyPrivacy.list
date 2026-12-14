@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：EasyPrivacy列表，隐私保护，屏蔽隐私追踪
 # 来源：https://easylist-downloads.adblockplus.org/easyprivacy.txt
-# 数量：40788条
+# 数量：40791条
 
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
@@ -32492,6 +32492,7 @@ DOMAIN-SUFFIX,stats.emmah.net
 DOMAIN-SUFFIX,stats.emmas.site
 DOMAIN-SUFFIX,stats.engel-apotheke.de
 DOMAIN-SUFFIX,stats.engeldirekt.de
+DOMAIN-SUFFIX,stats.eprice.fi
 DOMAIN-SUFFIX,stats.equium.io
 DOMAIN-SUFFIX,stats.erikinthekitchen.com
 DOMAIN-SUFFIX,stats.erlef.org
@@ -32500,6 +32501,7 @@ DOMAIN-SUFFIX,stats.estrema.it
 DOMAIN-SUFFIX,stats.evenchilada.com
 DOMAIN-SUFFIX,stats.executebig.org
 DOMAIN-SUFFIX,stats.exploratv.ca
+DOMAIN-SUFFIX,stats.ext.v35.us
 DOMAIN-SUFFIX,stats.extendedstayamerica.com
 DOMAIN-SUFFIX,stats.externulls.com
 DOMAIN-SUFFIX,stats.extramilefloorcare.com
@@ -39243,6 +39245,7 @@ DOMAIN-SUFFIX,webstats.americanbar.org
 DOMAIN-SUFFIX,webstats.bijenpatel.com
 DOMAIN-SUFFIX,webstats.cbre.com
 DOMAIN-SUFFIX,webstats.channel4.com
+DOMAIN-SUFFIX,webstats.ghostbuster.ai
 DOMAIN-SUFFIX,webstats.imf.org
 DOMAIN-SUFFIX,webstats.kronos.com
 DOMAIN-SUFFIX,webstats.sapo.pt
