@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：中文广告与隐私域名增量（anti-AD 减去本项目已覆盖部分与热门站点）
 # 来源：https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt + https://tranco-list.eu/top-1m.csv.zip
-# 数量：12600条
+# 数量：12606条
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,0013.cc
@@ -538,6 +538,7 @@ DOMAIN-SUFFIX,a-llq.whbmy.com
 DOMAIN-SUFFIX,a-m-s.adnonstop.com
 DOMAIN-SUFFIX,a-pagerank.net
 DOMAIN-SUFFIX,a-sta-cn.upltv.com
+DOMAIN-SUFFIX,a-static.com
 DOMAIN-SUFFIX,a.19869.com
 DOMAIN-SUFFIX,a.198banjia.com
 DOMAIN-SUFFIX,a.53yao.com
@@ -1082,6 +1083,7 @@ DOMAIN-SUFFIX,afishamedia.net
 DOMAIN-SUFFIX,afj.cc
 DOMAIN-SUFFIX,afminer.com
 DOMAIN-SUFFIX,afraidlanguage.com
+DOMAIN-SUFFIX,afrikad.com
 DOMAIN-SUFFIX,aftelecom.com.br
 DOMAIN-SUFFIX,afterclick.co
 DOMAIN-SUFFIX,afy11.net
@@ -2188,6 +2190,7 @@ DOMAIN-SUFFIX,campaigncog.com
 DOMAIN-SUFFIX,campaignlook.com
 DOMAIN-SUFFIX,campartner.com
 DOMAIN-SUFFIX,campcounselor.net
+DOMAIN-SUFFIX,camsense.com
 DOMAIN-SUFFIX,canem-auris.com
 DOMAIN-SUFFIX,cangshu.info
 DOMAIN-SUFFIX,canlytics.com
@@ -2562,6 +2565,7 @@ DOMAIN-SUFFIX,cnzz.net
 DOMAIN-SUFFIX,cnzz.pygold.net
 DOMAIN-SUFFIX,co85264.com
 DOMAIN-SUFFIX,coalkitchen.com
+DOMAIN-SUFFIX,coalmerchants.com
 DOMAIN-SUFFIX,coastersim.com
 DOMAIN-SUFFIX,coat0tire.com
 DOMAIN-SUFFIX,coatfood.com
@@ -2684,6 +2688,7 @@ DOMAIN-SUFFIX,consumable.com
 DOMAIN-SUFFIX,consumerknowhow.com
 DOMAIN-SUFFIX,consumerzero.com
 DOMAIN-SUFFIX,contadordevisitas.es
+DOMAIN-SUFFIX,contadorgratis.com
 DOMAIN-SUFFIX,contatoreaccessi.com
 DOMAIN-SUFFIX,contaxe.com
 DOMAIN-SUFFIX,content-cooperation.com
@@ -4037,7 +4042,6 @@ DOMAIN-SUFFIX,exitintel.com
 DOMAIN-SUFFIX,exitmonitor.com
 DOMAIN-SUFFIX,exoticads.com
 DOMAIN-SUFFIX,experianmarketingservices.digital
-DOMAIN-SUFFIX,expertfang.com
 DOMAIN-SUFFIX,explore-123.com
 DOMAIN-SUFFIX,exportdialog.com
 DOMAIN-SUFFIX,exter.weilanshan.com
@@ -7434,6 +7438,7 @@ DOMAIN-SUFFIX,n74s9.com
 DOMAIN-SUFFIX,na7.cc
 DOMAIN-SUFFIX,naayna.com
 DOMAIN-SUFFIX,nabaza.com
+DOMAIN-SUFFIX,nablounge.com
 DOMAIN-SUFFIX,nabucuo.com
 DOMAIN-SUFFIX,nads.wuaiso.com
 DOMAIN-SUFFIX,nadscdn.wuaiso.com
@@ -7759,6 +7764,7 @@ DOMAIN-SUFFIX,old.bullydog.com
 DOMAIN-SUFFIX,old.umcl.us
 DOMAIN-SUFFIX,oldfashionedoffer.com
 DOMAIN-SUFFIX,oldportcoffee.com
+DOMAIN-SUFFIX,oldschoolthumbs.com
 DOMAIN-SUFFIX,olgtex.com
 DOMAIN-SUFFIX,olivedaystee.com
 DOMAIN-SUFFIX,olmsoneenh.info
@@ -8429,6 +8435,7 @@ DOMAIN-SUFFIX,pupu.xnhh120.com
 DOMAIN-SUFFIX,purebloom.net
 DOMAIN-SUFFIX,purevideo.com
 DOMAIN-SUFFIX,purposepipe.com
+DOMAIN-SUFFIX,pursuitwomen.com
 DOMAIN-SUFFIX,puscomosca.com
 DOMAIN-SUFFIX,puserving.com
 DOMAIN-SUFFIX,push-engage.com
@@ -8436,7 +8443,6 @@ DOMAIN-SUFFIX,push-free.com
 DOMAIN-SUFFIX,push.5z5zw.com
 DOMAIN-SUFFIX,push.asahiinteractive.com
 DOMAIN-SUFFIX,push.daksham.in
-DOMAIN-SUFFIX,push.delivery.ethinking.de
 DOMAIN-SUFFIX,push.intreface.com
 DOMAIN-SUFFIX,push.neko-san.fr
 DOMAIN-SUFFIX,push.newscraft.io
@@ -8456,6 +8462,7 @@ DOMAIN-SUFFIX,pushinstruments.com
 DOMAIN-SUFFIX,pushjunky.com
 DOMAIN-SUFFIX,pushkahouse.com
 DOMAIN-SUFFIX,pushkaplus.com
+DOMAIN-SUFFIX,pushloop.io
 DOMAIN-SUFFIX,pushly.com
 DOMAIN-SUFFIX,pushme.magellanotech.it
 DOMAIN-SUFFIX,pushmejs.com
@@ -9142,6 +9149,7 @@ DOMAIN-SUFFIX,scarcestructure.com
 DOMAIN-SUFFIX,scarcesurprise.com
 DOMAIN-SUFFIX,scaredcomfort.com
 DOMAIN-SUFFIX,scaredsidewalk.com
+DOMAIN-SUFFIX,scaredsnake.com
 DOMAIN-SUFFIX,scaredsnakes.com
 DOMAIN-SUFFIX,scaredsong.com
 DOMAIN-SUFFIX,scarefowl.com
@@ -9426,7 +9434,6 @@ DOMAIN-SUFFIX,siedle-balkan.com
 DOMAIN-SUFFIX,sierrakermit.com
 DOMAIN-SUFFIX,sifakaoshi360.com
 DOMAIN-SUFFIX,sifomedia.se
-DOMAIN-SUFFIX,sigmawizard.com
 DOMAIN-SUFFIX,signalartists.com
 DOMAIN-SUFFIX,signalszone.com
 DOMAIN-SUFFIX,signaly.co
@@ -10702,7 +10709,6 @@ DOMAIN-SUFFIX,truehits3.gits.net.th
 DOMAIN-SUFFIX,truejasmine.com
 DOMAIN-SUFFIX,truenat.bid
 DOMAIN-SUFFIX,truepush.com
-DOMAIN-SUFFIX,truescuba.com
 DOMAIN-SUFFIX,trueselfkeys.com
 DOMAIN-SUFFIX,trugaze.io
 DOMAIN-SUFFIX,trunblock.com
