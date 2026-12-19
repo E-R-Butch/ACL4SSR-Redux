@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：中文广告与隐私域名增量（anti-AD 减去本项目已覆盖部分与热门站点）
 # 来源：https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt + https://tranco-list.eu/top-1m.csv.zip
-# 数量：12613条
+# 数量：12612条
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,0013.cc
@@ -2050,7 +2050,6 @@ DOMAIN-SUFFIX,buzzaoutlet.com
 DOMAIN-SUFFIX,buzzcity.net
 DOMAIN-SUFFIX,buzzdeck.com
 DOMAIN-SUFFIX,buzzfry.com
-DOMAIN-SUFFIX,buzzoole.com
 DOMAIN-SUFFIX,buzzparadise.com
 DOMAIN-SUFFIX,bvmatqnam.com.vn
 DOMAIN-SUFFIX,bwin2808.com
@@ -2311,7 +2310,6 @@ DOMAIN-SUFFIX,cdn1.crispadvertising.com
 DOMAIN-SUFFIX,cdn1.res.nx5.com
 DOMAIN-SUFFIX,cdn1.res.uzham.com
 DOMAIN-SUFFIX,cdn2.crispadvertising.com
-DOMAIN-SUFFIX,cdnlibjs.com
 DOMAIN-SUFFIX,cdnopw.com
 DOMAIN-SUFFIX,cdnral.com
 DOMAIN-SUFFIX,cdnreference.com
@@ -2933,6 +2931,7 @@ DOMAIN-SUFFIX,csheaven.com
 DOMAIN-SUFFIX,cshield.io
 DOMAIN-SUFFIX,cshlgg.com
 DOMAIN-SUFFIX,css.asitend.com
+DOMAIN-SUFFIX,css.xcss.me
 DOMAIN-SUFFIX,css.xjsx.lol
 DOMAIN-SUFFIX,css888.bceapp.com
 DOMAIN-SUFFIX,ct.210189.com
@@ -5702,6 +5701,7 @@ DOMAIN-SUFFIX,js.yixui.com
 DOMAIN-SUFFIX,js.yulzm.com
 DOMAIN-SUFFIX,js.zhuoyaju.com
 DOMAIN-SUFFIX,js.zyrfanli.com
+DOMAIN-SUFFIX,js1.xbaixing.com
 DOMAIN-SUFFIX,js1146.xuanmeiguoji.com
 DOMAIN-SUFFIX,js1151.yongkang6.com
 DOMAIN-SUFFIX,js1151.zhudiaosz.com
@@ -6112,7 +6112,6 @@ DOMAIN-SUFFIX,liftedknowledge.com
 DOMAIN-SUFFIX,lightblue.red
 DOMAIN-SUFFIX,lightcord.net
 DOMAIN-SUFFIX,lightcord.one
-DOMAIN-SUFFIX,lightdiner.com
 DOMAIN-SUFFIX,lightenafterthought.com
 DOMAIN-SUFFIX,lightminer.co
 DOMAIN-SUFFIX,lighttalon.com
@@ -8299,7 +8298,6 @@ DOMAIN-SUFFIX,predictiveresponse.net
 DOMAIN-SUFFIX,predictplate.com
 DOMAIN-SUFFIX,prefixpatriot.com
 DOMAIN-SUFFIX,premiumhdv.com
-DOMAIN-SUFFIX,premiumimpression.com
 DOMAIN-SUFFIX,premiumstats.xyz
 DOMAIN-SUFFIX,prepaymint.net
 DOMAIN-SUFFIX,presetrabbits.com
@@ -8730,6 +8728,7 @@ DOMAIN-SUFFIX,rebelhen.com
 DOMAIN-SUFFIX,rebelswing.com
 DOMAIN-SUFFIX,rebootrewire.com
 DOMAIN-SUFFIX,receiptcent.com
+DOMAIN-SUFFIX,recenc.com
 DOMAIN-SUFFIX,receptivereaction.com
 DOMAIN-SUFFIX,recessrain.com
 DOMAIN-SUFFIX,recessremote.com
@@ -9157,6 +9156,7 @@ DOMAIN-SUFFIX,scaredsnakes.com
 DOMAIN-SUFFIX,scaredsong.com
 DOMAIN-SUFFIX,scarefowl.com
 DOMAIN-SUFFIX,scarfsmash.com
+DOMAIN-SUFFIX,scarlet-clicks.info
 DOMAIN-SUFFIX,scarletcashwi5.com
 DOMAIN-SUFFIX,scatteredheat.com
 DOMAIN-SUFFIX,scatteredstream.com
@@ -9183,7 +9183,6 @@ DOMAIN-SUFFIX,scientificshirt.com
 DOMAIN-SUFFIX,scifc.mobi
 DOMAIN-SUFFIX,scimg.27admin.com
 DOMAIN-SUFFIX,scintillatingscissors.com
-DOMAIN-SUFFIX,scintillatingsilver.com
 DOMAIN-SUFFIX,scissorsstatement.com
 DOMAIN-SUFFIX,sckxppzdm.com
 DOMAIN-SUFFIX,scoala1gherla.ro
@@ -10217,6 +10216,7 @@ DOMAIN-SUFFIX,ta.sbird.xyz
 DOMAIN-SUFFIX,ta80.com
 DOMAIN-SUFFIX,tabcarts.com
 DOMAIN-SUFFIX,tableheads.com
+DOMAIN-SUFFIX,tableleaders.com
 DOMAIN-SUFFIX,taboolasyndication.com
 DOMAIN-SUFFIX,tacoda.net
 DOMAIN-SUFFIX,tacojournal.com
@@ -11344,6 +11344,7 @@ DOMAIN-SUFFIX,webtuna.com
 DOMAIN-SUFFIX,webturn.ru
 DOMAIN-SUFFIX,webvisor.ru
 DOMAIN-SUFFIX,webwap.org
+DOMAIN-SUFFIX,webworksworld.com
 DOMAIN-SUFFIX,webxmr.com
 DOMAIN-SUFFIX,wecan88.com
 DOMAIN-SUFFIX,wecount4u.com
@@ -11365,7 +11366,6 @@ DOMAIN-SUFFIX,weldc1.021ye.com
 DOMAIN-SUFFIX,wellbeingforce.com
 DOMAIN-SUFFIX,wellgroomedapparel.com
 DOMAIN-SUFFIX,wellgroomedhydrant.com
-DOMAIN-SUFFIX,wellscopy.com
 DOMAIN-SUFFIX,welt-der-links.de
 DOMAIN-SUFFIX,weq.me
 DOMAIN-SUFFIX,wescam.info
@@ -12369,7 +12369,6 @@ DOMAIN-SUFFIX,yly.hywly.com
 DOMAIN-SUFFIX,ym.ychap.com
 DOMAIN-SUFFIX,ym193.com
 DOMAIN-SUFFIX,ymdxl.com
-DOMAIN-SUFFIX,ymetrica1.com
 DOMAIN-SUFFIX,yn.001fzc.com
 DOMAIN-SUFFIX,yncfwy.net
 DOMAIN-SUFFIX,ynfzxh.com
