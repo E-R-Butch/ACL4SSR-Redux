@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：EasyPrivacy列表，隐私保护，屏蔽隐私追踪
 # 来源：https://easylist-downloads.adblockplus.org/easyprivacy.txt
-# 数量：40804条
+# 数量：40806条
 
 DOMAIN-SUFFIX,0.myikas.com
 DOMAIN-SUFFIX,0.net.easyjet.com
@@ -5265,6 +5265,7 @@ DOMAIN-SUFFIX,analytics.fnbfremont.com
 DOMAIN-SUFFIX,analytics.fnni.com
 DOMAIN-SUFFIX,analytics.footballdb.com
 DOMAIN-SUFFIX,analytics.foresee.com
+DOMAIN-SUFFIX,analytics.formassembly.com
 DOMAIN-SUFFIX,analytics.formstack.com
 DOMAIN-SUFFIX,analytics.freemake.com
 DOMAIN-SUFFIX,analytics.freespee.com
@@ -8706,6 +8707,7 @@ DOMAIN-SUFFIX,collect.bannercrowd.net
 DOMAIN-SUFFIX,collect.cap.ch
 DOMAIN-SUFFIX,collect.chaordicsystems.com
 DOMAIN-SUFFIX,collect.cloudsponge.com
+DOMAIN-SUFFIX,collect.daangn.com
 DOMAIN-SUFFIX,collect.deel.com
 DOMAIN-SUFFIX,collect.elvia.ch
 DOMAIN-SUFFIX,collect.ezidox.com
