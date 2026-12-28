@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：中文广告与隐私域名增量（anti-AD 减去本项目已覆盖部分与热门站点）
 # 来源：https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt + https://tranco-list.eu/top-1m.csv.zip
-# 数量：12718条
+# 数量：12721条
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,0013.cc
@@ -692,13 +692,11 @@ DOMAIN-SUFFIX,actuallysheep.com
 DOMAIN-SUFFIX,actuallysnake.com
 DOMAIN-SUFFIX,acxiomapac.com
 DOMAIN-SUFFIX,ad-adapex.io
-DOMAIN-SUFFIX,ad-api.4pyun.com
 DOMAIN-SUFFIX,ad-cache.dopool.com
 DOMAIN-SUFFIX,ad-channel.wikawika.xyz
 DOMAIN-SUFFIX,ad-cloud.jp
 DOMAIN-SUFFIX,ad-display.wikawika.xyz
 DOMAIN-SUFFIX,ad-fam.com
-DOMAIN-SUFFIX,ad-files.4pyun.com
 DOMAIN-SUFFIX,ad-miner.com
 DOMAIN-SUFFIX,ad-mixr.com
 DOMAIN-SUFFIX,ad-scope.com
@@ -1943,6 +1941,7 @@ DOMAIN-SUFFIX,boringpirate.com
 DOMAIN-SUFFIX,borsendental.com
 DOMAIN-SUFFIX,bosctrl32.com
 DOMAIN-SUFFIX,bosspush.com
+DOMAIN-SUFFIX,bot.agerun.jp
 DOMAIN-SUFFIX,botdetector.ru
 DOMAIN-SUFFIX,botize.com
 DOMAIN-SUFFIX,botscanner.com
@@ -2696,6 +2695,7 @@ DOMAIN-SUFFIX,consentmo-geo.com
 DOMAIN-SUFFIX,consentmodebanner.com
 DOMAIN-SUFFIX,constructioncans.com
 DOMAIN-SUFFIX,consumable.com
+DOMAIN-SUFFIX,consumerdebtnegotiation.com
 DOMAIN-SUFFIX,consumerknowhow.com
 DOMAIN-SUFFIX,consumerzero.com
 DOMAIN-SUFFIX,contadordevisitas.es
@@ -2703,6 +2703,7 @@ DOMAIN-SUFFIX,contadorgratis.com
 DOMAIN-SUFFIX,contatoreaccessi.com
 DOMAIN-SUFFIX,contaxe.com
 DOMAIN-SUFFIX,content-cooperation.com
+DOMAIN-SUFFIX,content-garden.com
 DOMAIN-SUFFIX,content.s8bbs.com
 DOMAIN-SUFFIX,content22.citi.eu
 DOMAIN-SUFFIX,contentiq.com
@@ -2839,6 +2840,7 @@ DOMAIN-SUFFIX,countino.de
 DOMAIN-SUFFIX,countit.ch
 DOMAIN-SUFFIX,countnow.de
 DOMAIN-SUFFIX,counto.de
+DOMAIN-SUFFIX,countok.de
 DOMAIN-SUFFIX,countomat.com
 DOMAIN-SUFFIX,countus.fr
 DOMAIN-SUFFIX,countyou.de
@@ -4432,6 +4434,7 @@ DOMAIN-SUFFIX,freestudio.info
 DOMAIN-SUFFIX,freetellafriend.com
 DOMAIN-SUFFIX,freetrafficsystem.com
 DOMAIN-SUFFIX,freeusersonline.com
+DOMAIN-SUFFIX,freewebcams.com
 DOMAIN-SUFFIX,freezingbuilding.com
 DOMAIN-SUFFIX,frequentflesh.com
 DOMAIN-SUFFIX,freshcounter.com
@@ -4442,7 +4445,6 @@ DOMAIN-SUFFIX,friendbuy.com
 DOMAIN-SUFFIX,friendlycrayon.com
 DOMAIN-SUFFIX,friendlyduck.com
 DOMAIN-SUFFIX,friendlyfold.com
-DOMAIN-SUFFIX,friskyfever.com
 DOMAIN-SUFFIX,frivol-ads.com
 DOMAIN-SUFFIX,frodx.com
 DOMAIN-SUFFIX,frog9alea.com
@@ -4798,6 +4800,7 @@ DOMAIN-SUFFIX,gridiogrid.com
 DOMAIN-SUFFIX,gripcorn.com
 DOMAIN-SUFFIX,gripdownload.co
 DOMAIN-SUFFIX,gritrig.com
+DOMAIN-SUFFIX,grmtech.net
 DOMAIN-SUFFIX,grocerycrew.com
 DOMAIN-SUFFIX,grocerydog.com
 DOMAIN-SUFFIX,groglog.com
@@ -5107,7 +5110,6 @@ DOMAIN-SUFFIX,hostchutney.com
 DOMAIN-SUFFIX,hostcontent.live
 DOMAIN-SUFFIX,hostingcloud.trade
 DOMAIN-SUFFIX,hostingcloud.win
-DOMAIN-SUFFIX,hostwaves.com
 DOMAIN-SUFFIX,hot-count.com
 DOMAIN-SUFFIX,hotadultvids.com
 DOMAIN-SUFFIX,hotelcloset.com
@@ -5595,6 +5597,7 @@ DOMAIN-SUFFIX,j1503.com
 DOMAIN-SUFFIX,j17.wenjutv.com
 DOMAIN-SUFFIX,j2.979067.com
 DOMAIN-SUFFIX,j3.dthznc.com
+DOMAIN-SUFFIX,j93557g.com
 DOMAIN-SUFFIX,jabalproperties.org
 DOMAIN-SUFFIX,jackalsmovie.com
 DOMAIN-SUFFIX,jailbulb.com
@@ -8396,7 +8399,6 @@ DOMAIN-SUFFIX,private4.com
 DOMAIN-SUFFIX,privateadx.com
 DOMAIN-SUFFIX,privateseiten.net
 DOMAIN-SUFFIX,privatewebseiten.com
-DOMAIN-SUFFIX,privyrecords.com
 DOMAIN-SUFFIX,prjslxhtx005.top
 DOMAIN-SUFFIX,prnetwork.de
 DOMAIN-SUFFIX,probablepartner.com
@@ -8963,7 +8965,6 @@ DOMAIN-SUFFIX,risk8belt.com
 DOMAIN-SUFFIX,ritzyrepresentative.com
 DOMAIN-SUFFIX,ritzyveil.com
 DOMAIN-SUFFIX,rival-contents.com
-DOMAIN-SUFFIX,rivcash.com
 DOMAIN-SUFFIX,rivrai.com
 DOMAIN-SUFFIX,rjs.niuxgame77.com
 DOMAIN-SUFFIX,rk.rongchengxxw.com
@@ -9337,6 +9338,7 @@ DOMAIN-SUFFIX,seenvault.com
 DOMAIN-SUFFIX,seespice.com
 DOMAIN-SUFFIX,seevolution.com
 DOMAIN-SUFFIX,seeyourdata.de
+DOMAIN-SUFFIX,segmenthub.com
 DOMAIN-SUFFIX,sehiba.com
 DOMAIN-SUFFIX,seitentipp.com
 DOMAIN-SUFFIX,seitwert.de
@@ -11204,6 +11206,7 @@ DOMAIN-SUFFIX,virtualpushplatform.com
 DOMAIN-SUFFIX,virtualvincent.com
 DOMAIN-SUFFIX,visam.info
 DOMAIN-SUFFIX,visibility-stats.com
+DOMAIN-SUFFIX,visibli.com
 DOMAIN-SUFFIX,visionary-business-52.com
 DOMAIN-SUFFIX,visionary-data-intuition.com
 DOMAIN-SUFFIX,visionary-enterprise-ingenuity.com
