@@ -55,3 +55,9 @@ DOMAIN,images.dmca.com
 
 # Statsig JS feature-gate and dynamic-configuration initialization (/v1/initialize).
 DOMAIN,featureassets.org
+
+# Cloudflare's published IPv4 time-service endpoints. Both returned valid NTP
+# replies over mainland direct, including repeated replies on the paced retest.
+# https://developers.cloudflare.com/time-services/ntp/usage/
+IP-CIDR,162.159.200.1/32,no-resolve
+IP-CIDR,162.159.200.123/32,no-resolve
