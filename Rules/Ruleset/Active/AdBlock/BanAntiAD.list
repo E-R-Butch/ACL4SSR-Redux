@@ -1,7 +1,7 @@
 # 广告列表 adblock rules
 # 内容：中文广告与隐私域名增量（anti-AD 减去本项目已覆盖部分与热门站点）
 # 来源：https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt + https://tranco-list.eu/top-1m.csv.zip
-# 数量：12846条
+# 数量：12840条
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,0013.cc
@@ -663,7 +663,6 @@ DOMAIN-SUFFIX,accountgram.com
 DOMAIN-SUFFIX,accountsdoor.com
 DOMAIN-SUFFIX,accurateanimal.com
 DOMAIN-SUFFIX,accuratecoal.com
-DOMAIN-SUFFIX,acebet.com
 DOMAIN-SUFFIX,acebunny.com
 DOMAIN-SUFFIX,acidicstraw.com
 DOMAIN-SUFFIX,acidpigs.com
@@ -2047,7 +2046,6 @@ DOMAIN-SUFFIX,bumpermash.com
 DOMAIN-SUFFIX,bumq.com
 DOMAIN-SUFFIX,bumskontakte.ch
 DOMAIN-SUFFIX,bunchbox.co
-DOMAIN-SUFFIX,bundle.kpzip.com
 DOMAIN-SUFFIX,bungeesleeves.com
 DOMAIN-SUFFIX,burgersalt.com
 DOMAIN-SUFFIX,burjam.com
@@ -3058,7 +3056,6 @@ DOMAIN-SUFFIX,d.14yaa.com
 DOMAIN-SUFFIX,d.beigedi.com
 DOMAIN-SUFFIX,d.hzblic.com
 DOMAIN-SUFFIX,d.jjyx.com
-DOMAIN-SUFFIX,d.kpzip.com
 DOMAIN-SUFFIX,d.lqrzc.com
 DOMAIN-SUFFIX,d.nnightkil.com
 DOMAIN-SUFFIX,d.rexuebi.com
@@ -4097,7 +4094,6 @@ DOMAIN-SUFFIX,exclusiveclicks.com
 DOMAIN-SUFFIX,exclusivepussy.com
 DOMAIN-SUFFIX,exe.bid
 DOMAIN-SUFFIX,executeknowledge.com
-DOMAIN-SUFFIX,existingwell.com
 DOMAIN-SUFFIX,exitblocked.com
 DOMAIN-SUFFIX,exitexplosion.com
 DOMAIN-SUFFIX,exitintel.com
@@ -4257,7 +4253,6 @@ DOMAIN-SUFFIX,ff123.hao0202.com
 DOMAIN-SUFFIX,ffb.feihuo.com
 DOMAIN-SUFFIX,fflsn.com
 DOMAIN-SUFFIX,ffmobi.com
-DOMAIN-SUFFIX,ffokikll.cliudbet.com
 DOMAIN-SUFFIX,ffre.ffrepair.com
 DOMAIN-SUFFIX,ffyoo.com
 DOMAIN-SUFFIX,fghm.ga25.com
@@ -5981,6 +5976,7 @@ DOMAIN-SUFFIX,kiss.blockplus.cc
 DOMAIN-SUFFIX,kitbit.net
 DOMAIN-SUFFIX,kitchenbasin.com
 DOMAIN-SUFFIX,kitetuning.com
+DOMAIN-SUFFIX,kits.frog.tw
 DOMAIN-SUFFIX,kittycatking.com
 DOMAIN-SUFFIX,kiwihk.net
 DOMAIN-SUFFIX,kj733.com
@@ -7183,6 +7179,7 @@ DOMAIN-SUFFIX,mediumpimpin.com
 DOMAIN-SUFFIX,mediwebinars.com
 DOMAIN-SUFFIX,medtronicsolutions.com
 DOMAIN-SUFFIX,meendocash.com
+DOMAIN-SUFFIX,meet3monk.com
 DOMAIN-SUFFIX,mega-stats.com
 DOMAIN-SUFFIX,megabanners.cf
 DOMAIN-SUFFIX,megavisites.com
@@ -7288,7 +7285,6 @@ DOMAIN-SUFFIX,mini.jijiplayer.com
 DOMAIN-SUFFIX,miniapp.qiluyidian.mobi
 DOMAIN-SUFFIX,minibilling.com
 DOMAIN-SUFFIX,minigames.versusgame.com
-DOMAIN-SUFFIX,mininews.kpzip.com
 DOMAIN-SUFFIX,mininghub.club
 DOMAIN-SUFFIX,minkatu.com
 DOMAIN-SUFFIX,minorcattle.com
@@ -7501,7 +7497,6 @@ DOMAIN-SUFFIX,mxm.plipala.com
 DOMAIN-SUFFIX,mxpopad.com
 DOMAIN-SUFFIX,my-ranking.de
 DOMAIN-SUFFIX,my.artfiles.online
-DOMAIN-SUFFIX,my.cliudbet.com
 DOMAIN-SUFFIX,my.robifirex.com
 DOMAIN-SUFFIX,my1fc.m.b5200.net
 DOMAIN-SUFFIX,my1fimg.m.b5200.net
@@ -7602,6 +7597,7 @@ DOMAIN-SUFFIX,nb.17zhaole.com
 DOMAIN-SUFFIX,nba.emohe.com
 DOMAIN-SUFFIX,nbbull.com
 DOMAIN-SUFFIX,nbojiajiao.bid
+DOMAIN-SUFFIX,nbrecsys.4paradigm.com
 DOMAIN-SUFFIX,ncaudienceexchange.com
 DOMAIN-SUFFIX,nch-software.info
 DOMAIN-SUFFIX,nch.xnghmc.com
@@ -7968,6 +7964,7 @@ DOMAIN-SUFFIX,openxadexchange.com
 DOMAIN-SUFFIX,operationchicken.com
 DOMAIN-SUFFIX,operationintelligence7.com
 DOMAIN-SUFFIX,operationnail.com
+DOMAIN-SUFFIX,operawise.com
 DOMAIN-SUFFIX,opinionbar.com
 DOMAIN-SUFFIX,opqsr.com
 DOMAIN-SUFFIX,oproi.com
@@ -8340,7 +8337,6 @@ DOMAIN-SUFFIX,plug1luge.com
 DOMAIN-SUFFIX,plug4norm.com
 DOMAIN-SUFFIX,plugin.2easydroid.com
 DOMAIN-SUFFIX,plugin.ws
-DOMAIN-SUFFIX,pluginsforyou.com
 DOMAIN-SUFFIX,plwan.com
 DOMAIN-SUFFIX,plyut.dldsrs.com
 DOMAIN-SUFFIX,pm.sdaiv.com
@@ -8588,7 +8584,6 @@ DOMAIN-SUFFIX,puppiesart.com
 DOMAIN-SUFFIX,pupu.xnhh120.com
 DOMAIN-SUFFIX,purebloom.net
 DOMAIN-SUFFIX,purevideo.com
-DOMAIN-SUFFIX,puritytowers.com
 DOMAIN-SUFFIX,purposepipe.com
 DOMAIN-SUFFIX,pursuitwomen.com
 DOMAIN-SUFFIX,puscomosca.com
@@ -8907,6 +8902,7 @@ DOMAIN-SUFFIX,records.dennisign.se
 DOMAIN-SUFFIX,recosenselabs.com
 DOMAIN-SUFFIX,recoset.com
 DOMAIN-SUFFIX,recreativ.ru
+DOMAIN-SUFFIX,recsys-crawl.4paradigm.com
 DOMAIN-SUFFIX,recyclehits.com
 DOMAIN-SUFFIX,recycleweights.com
 DOMAIN-SUFFIX,red-bees.com
@@ -9098,7 +9094,6 @@ DOMAIN-SUFFIX,roosterfirework.com
 DOMAIN-SUFFIX,roseincome.com
 DOMAIN-SUFFIX,roshade.to
 DOMAIN-SUFFIX,rote8mino.com
-DOMAIN-SUFFIX,rotproof.com
 DOMAIN-SUFFIX,rottenray.com
 DOMAIN-SUFFIX,routebug.com
 DOMAIN-SUFFIX,rovememoirs.com
@@ -9451,7 +9446,6 @@ DOMAIN-SUFFIX,sendingpanel.com
 DOMAIN-SUFFIX,sendingspire.com
 DOMAIN-SUFFIX,sendtraffic.com
 DOMAIN-SUFFIX,seniordynamic.com
-DOMAIN-SUFFIX,senscal.com
 DOMAIN-SUFFIX,sensible-ads.com
 DOMAIN-SUFFIX,sensor.org.ua
 DOMAIN-SUFFIX,sentinelbi.com
@@ -9541,7 +9535,6 @@ DOMAIN-SUFFIX,shenxiangkeji.com
 DOMAIN-SUFFIX,shillivee.pro
 DOMAIN-SUFFIX,shilongnianlopa.com
 DOMAIN-SUFFIX,shinpa.me
-DOMAIN-SUFFIX,shinycreated.com
 DOMAIN-SUFFIX,shinypond.com
 DOMAIN-SUFFIX,shipminttracking.net
 DOMAIN-SUFFIX,shippinginsights.com
@@ -9805,6 +9798,7 @@ DOMAIN-SUFFIX,sntzq.com
 DOMAIN-SUFFIX,snw5.jkjjkj.top
 DOMAIN-SUFFIX,snyu.com
 DOMAIN-SUFFIX,sobin.wang
+DOMAIN-SUFFIX,socialbackyard.com
 DOMAIN-SUFFIX,sociallist.org
 DOMAIN-SUFFIX,sociallyscared.com
 DOMAIN-SUFFIX,socialprofitmachine.com
@@ -10250,7 +10244,6 @@ DOMAIN-SUFFIX,sulkycook.com
 DOMAIN-SUFFIX,sultrytraffic.com
 DOMAIN-SUFFIX,sumatra.ai
 DOMAIN-SUFFIX,summerobject.com
-DOMAIN-SUFFIX,summerroofer.com
 DOMAIN-SUFFIX,sundxs.com
 DOMAIN-SUFFIX,sunflaggroup.com
 DOMAIN-SUFFIX,sunios.de
@@ -10622,6 +10615,7 @@ DOMAIN-SUFFIX,thirdrespect.com
 DOMAIN-SUFFIX,thomastorch.com
 DOMAIN-SUFFIX,thoseshades.com
 DOMAIN-SUFFIX,thoughtlessknot.com
+DOMAIN-SUFFIX,thrads.ai
 DOMAIN-SUFFIX,threechurch.com
 DOMAIN-SUFFIX,thriftyguru.com
 DOMAIN-SUFFIX,thrillasoft.com
